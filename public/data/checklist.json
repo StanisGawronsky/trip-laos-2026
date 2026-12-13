@@ -110,12 +110,12 @@
         },
         {
           "id": "flight-vte-lpq",
-          "text": "Lot Vientiane → Luang Prabang 23.12 (11:30–12:20) — kupić lub potwierdzić rezerwację",
+          "text": "Lot Lao Airlines QV101 Vientiane → Luang Prabang 23.12 (11:30–12:20) — kupić bilety",
           "plans": [
             "nong-khiaw"
           ],
           "due": "jak najszybciej",
-          "note": "Okres świąteczny, miejsca szybko znikają. Zapiszcie numer rezerwacji poza aplikacją."
+          "note": "Skyscanner 13.12: od ok. 164 zł/os. (653 zł za 4 osoby), ale najtańsze oferty są bez bagażu rejestrowanego. Przed zakupem sprawdźcie bagaż. Numer rezerwacji zapiszcie poza aplikacją."
         },
         {
           "id": "pakse-flights",

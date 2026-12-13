@@ -223,7 +223,7 @@
     },
     {
       "label": "Dzień 4 — 23 grudnia (środa) · Vientiane → Luang Prabang",
-      "daySummary": "Lot Vientiane → Luang Prabang 11:30–12:20 (ok. 50 min). Lotnisko Wattay jest ok. 4 km od centrum, więc wyjazd z hotelu ok. 9:30, a rano jest czas na spokojne śniadanie. Z lotniska w Luang Prabang do starego miasta jedzie się ok. 15 min. Po zameldowaniu lunch i spacer po półwyspie, potem Phou Si (wejdźcie przed 17:30, bo na zachód słońca robi się tłoczno) i nocny targ.",
+      "daySummary": "Lot Lao Airlines QV101 Vientiane → Luang Prabang 11:30–12:20 (bezpośredni, 50 min). Lotnisko Wattay jest ok. 4 km od centrum, więc wyjazd z hotelu ok. 9:30, a rano jest czas na spokojne śniadanie. Z lotniska w Luang Prabang do starego miasta jedzie się ok. 15 min. Po zameldowaniu lunch i spacer po półwyspie, potem Phou Si (wejdźcie przed 17:30, bo na zachód słońca robi się tłoczno) i nocny targ.",
       "blocks": [
         {
           "id": "d4-phousi",
@@ -312,7 +312,8 @@
           "to": "LPQ",
           "dep": "11:30",
           "arr": "12:20",
-          "info": "ok. 50 min",
+          "code": "QV101",
+          "info": "Lao Airlines · bezpośredni · 50 min",
           "note": "Wyjazd z hotelu ok. 9:30. Z lotniska do starego miasta ok. 15 min."
         }
       ],
