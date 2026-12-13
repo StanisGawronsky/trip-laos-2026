@@ -4,7 +4,7 @@
       "id": "nong-khiaw",
       "name": "Wariant Nong Khiaw",
       "route": "Vientiane · Luang Prabang · Nong Khiaw · Vang Vieng",
-      "travel": "Pociąg i van, bez lotów krajowych",
+      "travel": "Lot do Luang Prabang, dalej van i pociąg",
       "file": "trip-nong-khiaw.json"
     },
     {
@@ -12,8 +12,8 @@
       "name": "Wariant 4000 wysp",
       "route": "Pakse · 4000 wysp · Bolaven · Luang Prabang · Vang Vieng",
       "travel": "Loty VTE ⇄ Pakse, potem pociąg",
-      "file": "trip-pakse.json",
-      "hidden": true
+      "hidden": true,
+      "file": "trip-pakse.json"
     }
   ]
 }

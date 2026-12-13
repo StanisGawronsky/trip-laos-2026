@@ -4,7 +4,7 @@
     "dates": "20.12.2026 – 4.01.2027 (16 dni)",
     "companions": "L-S",
     "accommodation": "KUL: Hotel M9 Sepang (21.12), Moxy KL Chinatown (31.12–3.01); Laos: hotele do uzupełnienia",
-    "preferredTransport": "Pociąg Laos–Chiny, van/kierowca między miastami; lokalnie tuk-tuk, Grab/Loca",
+    "preferredTransport": "Lot Vientiane → Luang Prabang, dalej van i pociąg Laos–Chiny; lokalnie tuk-tuk, Grab/Loca",
     "center": {
       "lat": 19.2,
       "lng": 102.4
@@ -223,7 +223,7 @@
     },
     {
       "label": "Dzień 4 — 23 grudnia (środa) · Vientiane → Luang Prabang",
-      "daySummary": "Przejazd do Luang Prabang. W dokumencie jest droga (4 h 18 min, 310 km), ale realnie autem przez góry to 7–9 h. Szybsza opcja to pociąg Laos–Chiny: ok. 2 h z dworca w Vientiane (ok. 15 km od centrum) do Luang Prabang (ok. 10 km od starego miasta). Bilety (na paszport) szybko się wyprzedają, kupcie je kilka dni wcześniej w aplikacji LCR Ticket. Po południu Phou Si na zachód słońca i nocny targ.",
+      "daySummary": "Lot Vientiane → Luang Prabang 11:30–12:20 (ok. 50 min). Lotnisko Wattay jest ok. 4 km od centrum, więc wyjazd z hotelu ok. 9:30, a rano jest czas na spokojne śniadanie. Z lotniska w Luang Prabang do starego miasta jedzie się ok. 15 min. Po zameldowaniu lunch i spacer po półwyspie, potem Phou Si (wejdźcie przed 17:30, bo na zachód słońca robi się tłoczno) i nocny targ.",
       "blocks": [
         {
           "id": "d4-phousi",
@@ -266,6 +266,19 @@
       "returnTransport": null,
       "food": [
         {
+          "id": "f4-joma-lpq",
+          "meal": "Lunch",
+          "name": "Joma Bakery Café",
+          "address": "Luang Prabang",
+          "description": "Piekarnia-kawiarnia w centrum: śniadania, kanapki, sałatki i dobra kawa przez cały dzień. Wygodna na szybki posiłek po przyjeździe albo przed wyjazdem.",
+          "hours": "codz. 6:00–21:00",
+          "hoursApprox": false,
+          "price": "$",
+          "lat": 19.89354,
+          "lng": 102.13946,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Joma%20Bakery%20Caf%C3%A9%2C%20Luang%20Prabang"
+        },
+        {
           "id": "f4-dyen-sabai",
           "meal": "Kolacja",
           "name": "Dyen Sabai",
@@ -294,11 +307,13 @@
       ],
       "legs": [
         {
-          "mode": "train",
-          "from": "Vientiane",
-          "to": "Luang Prabang",
-          "info": "Pociąg Laos–Chiny ok. 2 h",
-          "note": "Alternatywa: samochód 7–9 h. Bilety w aplikacji LCR Ticket."
+          "mode": "plane",
+          "from": "VTE",
+          "to": "LPQ",
+          "dep": "11:30",
+          "arr": "12:20",
+          "info": "ok. 50 min",
+          "note": "Wyjazd z hotelu ok. 9:30. Z lotniska do starego miasta ok. 15 min."
         }
       ],
       "date": "2026-12-23",
@@ -560,7 +575,7 @@
           "meal": "Śniadanie",
           "name": "Joma Bakery Café",
           "address": "Luang Prabang",
-          "description": "Wczesne śniadanie i kawa na drogę przed wyjazdem.",
+          "description": "Piekarnia-kawiarnia w centrum: śniadania, kanapki, sałatki i dobra kawa przez cały dzień. Wygodna na szybki posiłek po przyjeździe albo przed wyjazdem.",
           "hours": "codz. 6:00–21:00",
           "hoursApprox": false,
           "price": "$",
