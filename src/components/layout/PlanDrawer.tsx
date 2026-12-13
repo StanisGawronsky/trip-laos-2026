@@ -61,6 +61,7 @@ export function PlanDrawer({ open, onClose }: Props) {
         </div>
 
         <div className="flex-1 overflow-y-auto p-4 space-y-5">
+          {plans.length > 1 ? (
           <section>
             <h2 className="text-[11px] font-bold uppercase tracking-wide text-gray-500 mb-2">Wariant</h2>
             <div className="space-y-2">
@@ -89,6 +90,7 @@ export function PlanDrawer({ open, onClose }: Props) {
             </div>
             <p className="text-[11px] text-gray-400 mt-2">Po zmianie wariantu zostajecie na tym samym dniu, więc łatwo porównać plany.</p>
           </section>
+          ) : null}
 
           <ChecklistSection planId={planId} />
 

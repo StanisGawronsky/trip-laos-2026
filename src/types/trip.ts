@@ -159,4 +159,6 @@ export interface PlanOption {
   route: string;
   travel: string;
   file: string;
+  /** Ukryty wariant (soft delete): dane zostają, aplikacja go nie pokazuje. */
+  hidden?: boolean;
 }

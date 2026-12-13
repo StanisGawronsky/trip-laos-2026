@@ -18,7 +18,7 @@ self.addEventListener("install", (event) => {
       const plansRes = await fetch("./data/plans.json", { cache: "no-cache" });
       const { plans } = await plansRes.clone().json();
       await data.put("./data/plans.json", plansRes);
-      await data.addAll(["./data/checklist.json", ...plans.map((p) => `./data/${p.file}`)]);
+      await data.addAll(["./data/checklist.json", ...plans.filter((p) => !p.hidden).map((p) => `./data/${p.file}`)]);
       await self.skipWaiting();
     })()
   );

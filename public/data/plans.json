@@ -12,7 +12,8 @@
       "name": "Wariant 4000 wysp",
       "route": "Pakse · 4000 wysp · Bolaven · Luang Prabang · Vang Vieng",
       "travel": "Loty VTE ⇄ Pakse, potem pociąg",
-      "file": "trip-pakse.json"
+      "file": "trip-pakse.json",
+      "hidden": true
     }
   ]
 }

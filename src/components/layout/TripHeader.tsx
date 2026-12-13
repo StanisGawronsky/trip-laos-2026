@@ -35,7 +35,7 @@ export function TripHeader() {
           type="button"
           onClick={() => setMenuOpen(true)}
           className="relative shrink-0 -ml-1 w-10 h-10 rounded-lg flex flex-col items-center justify-center gap-[5px] hover:bg-white/15 md:hover:bg-sand-dark"
-          aria-label={`Otwórz menu: wariant, lista do załatwienia${left ? ` (${left} zostało)` : ""}, dni`}
+          aria-label={`Otwórz menu: lista do załatwienia${left ? ` (${left} zostało)` : ""}, dni`}
         >
           {left > 0 ? (
             <span className="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-coral text-white text-[10px] font-bold flex items-center justify-center ring-2 ring-ocean md:ring-white">

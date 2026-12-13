@@ -54,7 +54,8 @@ export function TripProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     fetch(`${DATA_URL}plans.json`)
       .then((r) => r.json() as Promise<{ plans: PlanOption[] }>)
-      .then(({ plans }) => {
+      .then(({ plans: all }) => {
+        const plans = all.filter((p) => !p.hidden);
         setPlans(plans);
         setPlanId((cur) => (plans.some((p) => p.id === cur) ? cur : plans[0]?.id ?? ""));
       })
