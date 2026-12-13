@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { addCustomItem, removeCustomItem, toggleItem, useChecklist } from "../../utils/checklist";
+import { SyncBar } from "./SyncBar";
 
 export function ChecklistSection({ planId }: { planId: string }) {
   const { groups, checked, done, total } = useChecklist(planId);
@@ -15,6 +16,7 @@ export function ChecklistSection({ planId }: { planId: string }) {
           {done}/{total}
         </span>
       </div>
+      <SyncBar />
       <div className="h-2 rounded-full bg-gray-200 overflow-hidden mb-2">
         <div className="h-full bg-emerald-500 transition-all" style={{ width: `${pct}%` }} />
       </div>
@@ -97,7 +99,7 @@ export function ChecklistSection({ planId }: { planId: string }) {
           Dodaj
         </button>
       </form>
-      <p className="text-[11px] text-gray-400 mt-2">Postęp zapisuje się w tym telefonie i działa offline.</p>
+      
     </section>
   );
 }
