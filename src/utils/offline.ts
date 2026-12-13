@@ -38,6 +38,7 @@ export async function collectImageUrls(plans: PlanOption[]): Promise<string[]> {
   for (const p of plans) {
     const trip = (await (await fetch(`${import.meta.env.BASE_URL}data/${p.file}`)).json()) as TripData;
     const places = [...trip.days.flatMap((d) => d.blocks), ...trip.discovered];
+    trip.days.forEach((d) => d.stay?.images?.forEach((im) => urls.add(im.url)));
     places.forEach((pl) => {
       if (pl.imageUrl) urls.add(pl.imageUrl);
       pl.images?.forEach((u) => urls.add(u));

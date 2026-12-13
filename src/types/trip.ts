@@ -52,6 +52,14 @@ export interface PlaceBlock {
   googlePlaceId?: string | null;
 }
 
+export interface StayImage {
+  url: string;
+  caption: string;
+  /** Autor i licencja (Wikimedia Commons). */
+  credit: string;
+  page: string;
+}
+
 export interface Stay {
   name: string;
   address?: string;
@@ -59,6 +67,13 @@ export interface Stay {
   lat?: number | null;
   lng?: number | null;
   confirmed?: boolean;
+  description?: string;
+  facts?: string[];
+  walks?: string[];
+  images?: StayImage[];
+  /** Link do zdjęć samego hotelu (Google Maps), których nie kopiujemy na stronę. */
+  photosUrl?: string;
+  source?: string;
 }
 
 export interface Leg {

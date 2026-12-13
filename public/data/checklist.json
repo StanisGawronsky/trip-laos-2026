@@ -38,15 +38,6 @@
           "due": "do 18.12"
         },
         {
-          "id": "hotel-lpq-n",
-          "text": "Hotel w Luang Prabang — 23–26.12 (3 noce)",
-          "plans": [
-            "nong-khiaw"
-          ],
-          "due": "jak najszybciej",
-          "note": "Święta, więc wolne pokoje szybko znikają."
-        },
-        {
           "id": "hotel-nk",
           "text": "Nocleg w Nong Khiaw — 26–28.12 (2 noce)",
           "plans": [

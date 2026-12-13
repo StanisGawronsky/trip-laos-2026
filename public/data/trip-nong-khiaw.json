@@ -3,7 +3,7 @@
     "destination": "Laos i Kuala Lumpur · wariant Nong Khiaw",
     "dates": "20.12.2026 – 4.01.2027 (16 dni)",
     "companions": "L-S",
-    "accommodation": "KUL: Hotel M9 Sepang (21.12), Moxy KL Chinatown (31.12–3.01); Laos: hotele do uzupełnienia",
+    "accommodation": "KUL: Hotel M9 Sepang (21.12), Moxy KL Chinatown (31.12–3.01); Luang Prabang: Ammata Boutique Villa (23–26.12); reszta Laosu do uzupełnienia",
     "preferredTransport": "Lot Vientiane → Luang Prabang, dalej van i pociąg Laos–Chiny; lokalnie tuk-tuk, Grab/Loca",
     "center": {
       "lat": 19.2,
@@ -223,7 +223,7 @@
     },
     {
       "label": "Dzień 4 — 23 grudnia (środa) · Vientiane → Luang Prabang",
-      "daySummary": "Lot Lao Airlines QV101 Vientiane → Luang Prabang 11:30–12:20 (bezpośredni, 50 min). Lotnisko Wattay jest ok. 4 km od centrum, więc wyjazd z hotelu ok. 9:30, a rano jest czas na spokojne śniadanie. Z lotniska w Luang Prabang do starego miasta jedzie się ok. 15 min. Po zameldowaniu lunch i spacer po półwyspie, potem Phou Si (wejdźcie przed 17:30, bo na zachód słońca robi się tłoczno) i nocny targ.",
+      "daySummary": "Lot Lao Airlines QV101 Vientiane → Luang Prabang 11:30–12:20 (bezpośredni, 50 min). Lotnisko Wattay jest ok. 4 km od centrum, więc wyjazd z hotelu ok. 9:30, a rano jest czas na spokojne śniadanie. Z lotniska do hotelu Ammata Boutique Villa jest ok. 2 km (ok. 10 min). Zameldowanie od 13:30, więc w razie czego zostawcie bagaż w recepcji i idźcie na lunch do Joma (ok. 3 min pieszo). Potem spacer po półwyspie, potem Phou Si (wejdźcie przed 17:30, bo na zachód słońca robi się tłoczno) i nocny targ.",
       "blocks": [
         {
           "id": "d4-phousi",
@@ -314,17 +314,64 @@
           "arr": "12:20",
           "code": "QV101",
           "info": "Lao Airlines · bezpośredni · 50 min",
-          "note": "Wyjazd z hotelu ok. 9:30. Z lotniska do starego miasta ok. 15 min."
+          "note": "Wyjazd z hotelu ok. 9:30. Z lotniska do hotelu Ammata ok. 10 min."
         }
       ],
       "date": "2026-12-23",
       "short": "L. Prabang",
       "stay": {
-        "name": "Luang Prabang",
-        "lat": 19.888,
-        "lng": 102.137,
-        "note": "Hotel do uzupełnienia. Najwygodniej na półwyspie starego miasta.",
-        "confirmed": false
+        "name": "Ammata Boutique Villa",
+        "address": "Kounxoau Road, Ban Wat Nong, Luang Prabang",
+        "lat": 19.89564,
+        "lng": 102.14027,
+        "note": "3 noce (23–26.12) · zarezerwowane",
+        "confirmed": true,
+        "description": "Kameralny hotel butikowy w stylu bed and breakfast: 19 klimatyzowanych pokoi, każdy urządzony inaczej, część z werandą. Ma ogród z tarasem, kawiarnię i bar. Stoi w spokojnej uliczce na półwyspie starego miasta, ok. 150 m od świątyni Wat Sene i blisko Mekongu, więc prawie wszystko z planu na te dni macie w zasięgu krótkiego spaceru.",
+        "facts": [
+          "Zameldowanie 13:30–22:00",
+          "Wymeldowanie do 11:30",
+          "Śniadanie 7:30–10:00",
+          "Wi-Fi",
+          "Recepcja 24 h",
+          "Przechowalnia bagażu",
+          "Pralnia",
+          "Brak basenu",
+          "Ocena 7,8/10 (40 opinii)"
+        ],
+        "walks": [
+          "Wat Xieng Thong i Tak Bat: ok. 5 min pieszo",
+          "Pałac Królewski i Phou Si: ok. 10 min",
+          "Nocny targ: ok. 10–12 min",
+          "Lotnisko: ok. 2 km, 10 min autem"
+        ],
+        "images": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Wat_Sensoukharam_%2833528300926%29.jpg/960px-Wat_Sensoukharam_%2833528300926%29.jpg",
+            "caption": "Wat Sene (Wat Sensoukharam), ok. 150 m od hotelu",
+            "credit": "Caitriana Nicholson, CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Wat_Sensoukharam_(33528300926).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg/960px-Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg",
+            "caption": "Wat Sene z bliska",
+            "credit": "McKay Savage, CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_(6582094539).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg/960px-20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg",
+            "caption": "Ulica Sakkaline, główna ulica półwyspu",
+            "credit": "Jakub Hałun, CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg/960px-The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg",
+            "caption": "Mekong przy Wat Xieng Thong, ok. 350 m od hotelu",
+            "credit": "shankar s., CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_(14418728169).jpg"
+          }
+        ],
+        "photosUrl": "https://www.google.com/maps/search/?api=1&query=Ammata+Boutique+Villa+Luang+Prabang",
+        "source": "Dane hotelu: check24.de, stan na 13.12.2026"
       }
     },
     {
@@ -441,11 +488,58 @@
       "date": "2026-12-24",
       "short": "L. Prabang",
       "stay": {
-        "name": "Luang Prabang",
-        "lat": 19.888,
-        "lng": 102.137,
-        "note": "Hotel do uzupełnienia. Najwygodniej na półwyspie starego miasta.",
-        "confirmed": false
+        "name": "Ammata Boutique Villa",
+        "address": "Kounxoau Road, Ban Wat Nong, Luang Prabang",
+        "lat": 19.89564,
+        "lng": 102.14027,
+        "note": "3 noce (23–26.12) · zarezerwowane",
+        "confirmed": true,
+        "description": "Kameralny hotel butikowy w stylu bed and breakfast: 19 klimatyzowanych pokoi, każdy urządzony inaczej, część z werandą. Ma ogród z tarasem, kawiarnię i bar. Stoi w spokojnej uliczce na półwyspie starego miasta, ok. 150 m od świątyni Wat Sene i blisko Mekongu, więc prawie wszystko z planu na te dni macie w zasięgu krótkiego spaceru.",
+        "facts": [
+          "Zameldowanie 13:30–22:00",
+          "Wymeldowanie do 11:30",
+          "Śniadanie 7:30–10:00",
+          "Wi-Fi",
+          "Recepcja 24 h",
+          "Przechowalnia bagażu",
+          "Pralnia",
+          "Brak basenu",
+          "Ocena 7,8/10 (40 opinii)"
+        ],
+        "walks": [
+          "Wat Xieng Thong i Tak Bat: ok. 5 min pieszo",
+          "Pałac Królewski i Phou Si: ok. 10 min",
+          "Nocny targ: ok. 10–12 min",
+          "Lotnisko: ok. 2 km, 10 min autem"
+        ],
+        "images": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Wat_Sensoukharam_%2833528300926%29.jpg/960px-Wat_Sensoukharam_%2833528300926%29.jpg",
+            "caption": "Wat Sene (Wat Sensoukharam), ok. 150 m od hotelu",
+            "credit": "Caitriana Nicholson, CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Wat_Sensoukharam_(33528300926).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg/960px-Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg",
+            "caption": "Wat Sene z bliska",
+            "credit": "McKay Savage, CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_(6582094539).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg/960px-20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg",
+            "caption": "Ulica Sakkaline, główna ulica półwyspu",
+            "credit": "Jakub Hałun, CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg/960px-The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg",
+            "caption": "Mekong przy Wat Xieng Thong, ok. 350 m od hotelu",
+            "credit": "shankar s., CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_(14418728169).jpg"
+          }
+        ],
+        "photosUrl": "https://www.google.com/maps/search/?api=1&query=Ammata+Boutique+Villa+Luang+Prabang",
+        "source": "Dane hotelu: check24.de, stan na 13.12.2026"
       }
     },
     {
@@ -520,11 +614,58 @@
       "date": "2026-12-25",
       "short": "L. Prabang",
       "stay": {
-        "name": "Luang Prabang",
-        "lat": 19.888,
-        "lng": 102.137,
-        "note": "Hotel do uzupełnienia. Najwygodniej na półwyspie starego miasta.",
-        "confirmed": false
+        "name": "Ammata Boutique Villa",
+        "address": "Kounxoau Road, Ban Wat Nong, Luang Prabang",
+        "lat": 19.89564,
+        "lng": 102.14027,
+        "note": "3 noce (23–26.12) · zarezerwowane",
+        "confirmed": true,
+        "description": "Kameralny hotel butikowy w stylu bed and breakfast: 19 klimatyzowanych pokoi, każdy urządzony inaczej, część z werandą. Ma ogród z tarasem, kawiarnię i bar. Stoi w spokojnej uliczce na półwyspie starego miasta, ok. 150 m od świątyni Wat Sene i blisko Mekongu, więc prawie wszystko z planu na te dni macie w zasięgu krótkiego spaceru.",
+        "facts": [
+          "Zameldowanie 13:30–22:00",
+          "Wymeldowanie do 11:30",
+          "Śniadanie 7:30–10:00",
+          "Wi-Fi",
+          "Recepcja 24 h",
+          "Przechowalnia bagażu",
+          "Pralnia",
+          "Brak basenu",
+          "Ocena 7,8/10 (40 opinii)"
+        ],
+        "walks": [
+          "Wat Xieng Thong i Tak Bat: ok. 5 min pieszo",
+          "Pałac Królewski i Phou Si: ok. 10 min",
+          "Nocny targ: ok. 10–12 min",
+          "Lotnisko: ok. 2 km, 10 min autem"
+        ],
+        "images": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Wat_Sensoukharam_%2833528300926%29.jpg/960px-Wat_Sensoukharam_%2833528300926%29.jpg",
+            "caption": "Wat Sene (Wat Sensoukharam), ok. 150 m od hotelu",
+            "credit": "Caitriana Nicholson, CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Wat_Sensoukharam_(33528300926).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg/960px-Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg",
+            "caption": "Wat Sene z bliska",
+            "credit": "McKay Savage, CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_(6582094539).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg/960px-20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg",
+            "caption": "Ulica Sakkaline, główna ulica półwyspu",
+            "credit": "Jakub Hałun, CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg/960px-The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg",
+            "caption": "Mekong przy Wat Xieng Thong, ok. 350 m od hotelu",
+            "credit": "shankar s., CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_(14418728169).jpg"
+          }
+        ],
+        "photosUrl": "https://www.google.com/maps/search/?api=1&query=Ammata+Boutique+Villa+Luang+Prabang",
+        "source": "Dane hotelu: check24.de, stan na 13.12.2026"
       }
     },
     {
