@@ -1,0 +1,221 @@
+{
+  "groups": [
+    {
+      "title": "Dokumenty i zdrowie",
+      "items": [
+        {
+          "id": "passport",
+          "text": "Paszport ważny min. 6 miesięcy od powrotu, min. 2 wolne strony"
+        },
+        {
+          "id": "evisa",
+          "text": "Wiza do Laosu: eVisa online albo visa on arrival w Vientiane",
+          "note": "Na lotnisku: USD gotówką i zdjęcie paszportowe. eVisa najlepiej załatwić przed wyjazdem.",
+          "due": "do 15.12"
+        },
+        {
+          "id": "insurance",
+          "text": "Ubezpieczenie podróżne z leczeniem i aktywnościami (balon, kajaki, trekking)",
+          "due": "do 18.12"
+        },
+        {
+          "id": "travel-med",
+          "text": "Konsultacja w poradni medycyny podróży (szczepienia, środki na komary)",
+          "due": "jak najszybciej"
+        },
+        {
+          "id": "copies",
+          "text": "Kopie paszportu i rezerwacji w telefonie i w chmurze"
+        }
+      ]
+    },
+    {
+      "title": "Noclegi",
+      "items": [
+        {
+          "id": "hotel-vte-22",
+          "text": "Hotel w Vientiane — 22.12",
+          "due": "do 18.12"
+        },
+        {
+          "id": "hotel-nk",
+          "text": "Nocleg w Nong Khiaw — 26–28.12 (2 noce)",
+          "plans": [
+            "nong-khiaw"
+          ]
+        },
+        {
+          "id": "hotel-vv-n",
+          "text": "Hotel w Vang Vieng — 28–30.12 (2 noce)",
+          "plans": [
+            "nong-khiaw"
+          ]
+        },
+        {
+          "id": "hotel-pakse",
+          "text": "Hotel w Pakse — 23–26.12 (3 noce)",
+          "plans": [
+            "pakse"
+          ],
+          "note": "Albo 24.12 nocleg na Don Det lub Don Khon."
+        },
+        {
+          "id": "hotel-vte-26",
+          "text": "Hotel w Vientiane — 26.12",
+          "plans": [
+            "pakse"
+          ]
+        },
+        {
+          "id": "hotel-lpq-p",
+          "text": "Hotel w Luang Prabang — 27–29.12 (2 noce)",
+          "plans": [
+            "pakse"
+          ],
+          "due": "jak najszybciej"
+        },
+        {
+          "id": "hotel-vv-p",
+          "text": "Hotel w Vang Vieng — 29.12",
+          "plans": [
+            "pakse"
+          ]
+        },
+        {
+          "id": "hotel-vte-30",
+          "text": "Hotel w Vientiane — 30.12 (blisko centrum, rano lot)"
+        }
+      ]
+    },
+    {
+      "title": "Transport",
+      "items": [
+        {
+          "id": "check-flights",
+          "text": "Sprawdzić w rezerwacji godziny lotów VTE→KUL (31.12) i FRA→POZ (4.01)",
+          "note": "W dokumencie są rozbieżności w czasie lotu i godzinie wylotu."
+        },
+        {
+          "id": "flight-kul-vte",
+          "text": "Lot KUL → Vientiane 22.12 (7:10) — potwierdzić rezerwację"
+        },
+        {
+          "id": "flight-vte-lpq",
+          "text": "Lot Lao Airlines QV101 Vientiane → Luang Prabang 23.12 (11:30–12:20) — kupić bilety",
+          "plans": [
+            "nong-khiaw"
+          ],
+          "due": "jak najszybciej",
+          "note": "Skyscanner 13.12: od ok. 164 zł/os. (653 zł za 4 osoby), ale najtańsze oferty są bez bagażu rejestrowanego. Przed zakupem sprawdźcie bagaż. Numer rezerwacji zapiszcie poza aplikacją."
+        },
+        {
+          "id": "pakse-flights",
+          "text": "Loty Vientiane → Pakse (23.12) i Pakse → Vientiane (26.12)",
+          "plans": [
+            "pakse"
+          ],
+          "due": "jak najszybciej"
+        },
+        {
+          "id": "lcr-app",
+          "text": "Zainstalować aplikację LCR Ticket i założyć konto (paszport)"
+        },
+        {
+          "id": "train-n",
+          "text": "Bilety na pociąg: Luang Prabang → Vang Vieng 28.12 i Vang Vieng → Vientiane 30.12",
+          "plans": [
+            "nong-khiaw"
+          ],
+          "note": "Sprzedaż rusza kilka dni przed kursem i bilety szybko znikają. Kupujcie od razu po otwarciu."
+        },
+        {
+          "id": "train-p",
+          "text": "Bilety na pociąg: VTE→LPQ 27.12, LPQ→VV 29.12, VV→VTE 30.12",
+          "plans": [
+            "pakse"
+          ],
+          "note": "Sprzedaż rusza kilka dni przed kursem i bilety szybko znikają. Kupujcie od razu po otwarciu."
+        },
+        {
+          "id": "van-nk",
+          "text": "Van/kierowca: LPQ → Nong Khiaw 26.12 (z postojem w Pak Ou) i Nong Khiaw → LPQ 28.12",
+          "plans": [
+            "nong-khiaw"
+          ]
+        },
+        {
+          "id": "driver-south",
+          "text": "Kierowca na południu: Wat Phou 23.12, 4000 wysp 24.12, Bolaven 25.12",
+          "plans": [
+            "pakse"
+          ]
+        },
+        {
+          "id": "apps",
+          "text": "Aplikacje: Grab (Malezja), LOCA (Laos), Google Maps z mapami offline Laosu"
+        }
+      ]
+    },
+    {
+      "title": "Rezerwacje i atrakcje",
+      "items": [
+        {
+          "id": "xmas-dinner-n",
+          "text": "Wigilijna kolacja 24.12 — Manda de Laos",
+          "plans": [
+            "nong-khiaw"
+          ],
+          "due": "jak najszybciej"
+        },
+        {
+          "id": "xmas-dinner-p",
+          "text": "Wigilijna kolacja 24.12 — Don Det lub Pakse",
+          "plans": [
+            "pakse"
+          ]
+        },
+        {
+          "id": "balloon",
+          "text": "Lot balonem w Vang Vieng — rezerwacja dzień wcześniej (opcjonalnie)"
+        },
+        {
+          "id": "nye",
+          "text": "Sylwester w KLCC: plan dotarcia i powrotu do hotelu"
+        },
+        {
+          "id": "bijan",
+          "text": "Stolik w Bijan na 2.01 (opcjonalnie)"
+        }
+      ]
+    },
+    {
+      "title": "Pieniądze i pakowanie",
+      "items": [
+        {
+          "id": "usd",
+          "text": "Gotówka USD (wiza, zapas na Laos)"
+        },
+        {
+          "id": "card",
+          "text": "Karta bez prowizji za przewalutowanie i bankomaty"
+        },
+        {
+          "id": "adapter",
+          "text": "Przejściówka uniwersalna (Malezja: wtyczki typu G)"
+        },
+        {
+          "id": "warm",
+          "text": "Polar na chłodne poranki w Laosie i czołówka na Pha Daeng"
+        },
+        {
+          "id": "temple",
+          "text": "Ubrania do świątyń: zakryte ramiona i kolana"
+        },
+        {
+          "id": "offline",
+          "text": "Przed wyjazdem otworzyć tę aplikację na Wi-Fi i zapisać ją na offline (menu ☰)"
+        }
+      ]
+    }
+  ]
+}

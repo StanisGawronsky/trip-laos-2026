@@ -1,0 +1,1918 @@
+{
+  "meta": {
+    "destination": "Laos i Kuala Lumpur · wariant Nong Khiaw",
+    "dates": "20.12.2026 – 4.01.2027 (16 dni)",
+    "companions": "L-S",
+    "accommodation": "KUL: Hotel M9 Sepang (21.12), Moxy KL Chinatown (31.12–3.01); Luang Prabang: Ammata Boutique Villa (23–26.12); reszta Laosu do uzupełnienia",
+    "preferredTransport": "Lot Vientiane → Luang Prabang, dalej van i pociąg Laos–Chiny; lokalnie tuk-tuk, Grab/Loca",
+    "center": {
+      "lat": 19.2,
+      "lng": 102.4
+    },
+    "zoom": 7
+  },
+  "days": [
+    {
+      "label": "Dzień 1 — 20 grudnia (niedziela) · Poznań → Frankfurt → Kuala Lumpur",
+      "daySummary": "Lot LH1389 POZ→FRA 15:05–16:40 (A319, 1 h 25 min), ok. 5 h przesiadki we Frankfurcie, potem LH704 FRA→KUL 21:30 → 16:40 następnego dnia (B787, 12 h 10 min). W samolocie warto od razu przestawić się na czas malezyjski (+7 h).",
+      "blocks": [],
+      "returnTransport": null,
+      "food": [],
+      "foodNote": "Dzień w podróży: posiłki na pokładzie, a na 5-godzinnej przesiadce we Frankfurcie spokojnie zjecie w strefie odlotów.",
+      "legs": [
+        {
+          "mode": "plane",
+          "from": "POZ",
+          "to": "FRA",
+          "dep": "15:05",
+          "arr": "16:40",
+          "code": "LH1389",
+          "info": "Airbus A319 · 1 h 25 min",
+          "note": "Przesiadka we Frankfurcie ok. 5 h"
+        },
+        {
+          "mode": "plane",
+          "from": "FRA",
+          "to": "KUL",
+          "dep": "21:30",
+          "arr": "16:40 +1",
+          "code": "LH704",
+          "info": "Boeing 787 · 12 h 10 min"
+        }
+      ],
+      "date": "2026-12-20",
+      "short": "Lot",
+      "stay": {
+        "name": "Noc w samolocie",
+        "note": "Lot LH704 Frankfurt → Kuala Lumpur",
+        "confirmed": true
+      }
+    },
+    {
+      "label": "Dzień 2 — 21 grudnia (poniedziałek) · Kuala Lumpur (KLIA)",
+      "daySummary": "Lądowanie w KLIA o 16:40. Nocleg w Hotelu M9 Sepang KLIA (No 31, Jalan SIP 1, Sepang; 155 MYR, ok. 140 zł), blisko lotniska, bo rano jest lot do Vientiane o 7:10. Na kolację najbliżej jest Mitsui Outlet Park (ok. 10 min Grabem); do centrum KL jest ok. 1 h, więc nie warto jechać.",
+      "blocks": [
+        {
+          "id": "d2-mitsui",
+          "type": "zwiedzanie",
+          "time": "Wieczor",
+          "name": "Mitsui Outlet Park KLIA Sepang",
+          "address": "Persiaran Komersial, 64000 KLIA, Sepang",
+          "description": "Centrum outletowe kilka minut od hotelu M9 i lotniska KLIA, z dużą strefą restauracji. Najprostsze miejsce na pierwszą kolację po długim locie, bez jazdy do centrum KL (ok. 1 h).",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui%20Outlet%20Park%20KLIA%20Sepang%202.78038%2C101.67733",
+          "lat": 2.7803773,
+          "lng": 101.6773332,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mitsui_Outlet_Park_KLIA_Sepang.jpg/960px-Mitsui_Outlet_Park_KLIA_Sepang.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mitsui_Outlet_Park_KLIA_Sepang.jpg/960px-Mitsui_Outlet_Park_KLIA_Sepang.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mitsui_Outlet_Park_KLIA_Sepang_HOHO_Selangor_%28230625%29.jpg/960px-Mitsui_Outlet_Park_KLIA_Sepang_HOHO_Selangor_%28230625%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mitsui_Outlet_Park_KLIA_Sepang_signboard_%28211128%29.jpg/960px-Mitsui_Outlet_Park_KLIA_Sepang_signboard_%28211128%29.jpg"
+          ],
+          "hours": "10:00–22:00"
+        }
+      ],
+      "localTips": "Grab działa w całej Malezji (płatność kartą w aplikacji). Gniazdka typu G (brytyjskie), więc przyda się przejściówka. Kurs orientacyjny: 1 MYR ≈ 0,9 zł.",
+      "returnTransport": null,
+      "food": [],
+      "foodNote": "Kolacja w Mitsui Outlet Park (w planie dnia): kilkadziesiąt restauracji obok hotelu.",
+      "legs": [
+        {
+          "mode": "car",
+          "from": "KLIA",
+          "to": "Hotel M9 Sepang",
+          "info": "Grab ok. 10–15 min"
+        }
+      ],
+      "date": "2026-12-21",
+      "short": "KUL",
+      "stay": {
+        "name": "Hotel M9 Sepang KLIA",
+        "address": "No 31, Jalan SIP 1, 43900 Sepang",
+        "lat": 2.80005,
+        "lng": 101.6845,
+        "note": "1 noc · 155 MYR (ok. 140 zł) · ok. 10 min od lotniska KLIA",
+        "confirmed": true
+      }
+    },
+    {
+      "label": "Dzień 3 — 22 grudnia (wtorek) · Kuala Lumpur → Vientiane",
+      "daySummary": "Lot KUL→VTE 7:10–8:50; z hotelu M9 na lotnisko ok. 10–15 min, więc wyjazd ok. 5:00. Po wizie i zameldowaniu Patuxai, a po przerwie obiadowej Wat Si Saket i Haw Phra Kaew (naprzeciw siebie, otwarte do 16:00). Wieczorem bulwar nad Mekongiem. Nocleg w Vientiane (do uzupełnienia).",
+      "blocks": [
+        {
+          "id": "d3-patuxai",
+          "type": "zwiedzanie",
+          "time": "Przedpoludnie",
+          "name": "Patuxai",
+          "address": "Lane Xang Ave, Vientiane",
+          "description": "Pomnik Zwycięstwa nazywany laotańskim Łukiem Triumfalnym. Ze szczytu (schody) widać całą aleję Lane Xang i Pałac Prezydencki.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Patuxai%2017.97056%2C102.61861",
+          "lat": 17.97055556,
+          "lng": 102.61861111,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/960px-Vientiane_-_Patuxai_-_0003.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/960px-Vientiane_-_Patuxai_-_0003.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Patuxai_Honest_Note.jpg/960px-Patuxai_Honest_Note.jpg"
+          ],
+          "hours": "8:00–17:00",
+          "price": "ok. 30 000 LAK"
+        },
+        {
+          "id": "d3-si-saket",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Wat Si Saket",
+          "address": "Lane Xang Ave / Setthathirath Rd, Vientiane",
+          "description": "Najstarsza zachowana świątynia Vientiane (1818), jedyna, która przetrwała syjamskie zniszczenia w 1827 r. Krużganki kryją ponad 6000 małych figurek Buddy.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wat%20Si%20Saket%2017.96306%2C102.61167",
+          "lat": 17.96305556,
+          "lng": 102.61166667,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Wat_Si_Saket_in_its_paved_courtyard_Vientiane_Laos.jpg/960px-Wat_Si_Saket_in_its_paved_courtyard_Vientiane_Laos.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Wat_Si_Saket_in_its_paved_courtyard_Vientiane_Laos.jpg/960px-Wat_Si_Saket_in_its_paved_courtyard_Vientiane_Laos.jpg"
+          ],
+          "hours": "8:00–12:00, 13:00–16:00",
+          "price": "ok. 30 000 LAK"
+        },
+        {
+          "id": "d3-phra-kaew",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Haw Phra Kaew",
+          "address": "Setthathirath Rd, Vientiane",
+          "description": "Dawna królewska świątynia Szmaragdowego Buddy, dziś muzeum sztuki religijnej, naprzeciwko Wat Si Saket. Oba miejsca zwiedza się razem w ok. 1,5 h.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Haw%20Phra%20Kaew%2017.96139%2C102.61167",
+          "lat": 17.96138889,
+          "lng": 102.61166667,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Vat_Phra_K%C3%A8o.JPG/960px-Vat_Phra_K%C3%A8o.JPG",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Vat_Phra_K%C3%A8o.JPG/960px-Vat_Phra_K%C3%A8o.JPG",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Buddha_statues_2_-_Haw_Phra_Kaew.jpg/960px-Buddha_statues_2_-_Haw_Phra_Kaew.jpg"
+          ],
+          "hours": "8:00–12:00, 13:00–16:00",
+          "price": "ok. 30 000 LAK"
+        },
+        {
+          "id": "d3-riverside",
+          "type": "zwiedzanie",
+          "time": "Wieczor",
+          "name": "Bulwar nad Mekongiem i nocny targ",
+          "address": "Fa Ngum Rd, Vientiane",
+          "description": "Wieczorny spacer bulwarem z pomnikiem króla Anouvonga, zachód słońca nad Mekongiem (na drugim brzegu już Tajlandia) i nocny targ z ubraniami i jedzeniem.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bulwar%20nad%20Mekongiem%20i%20nocny%20targ%2017.96200%2C102.60400",
+          "lat": 17.962,
+          "lng": 102.604,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/StadAnouvong-entrance-2011.JPG/960px-StadAnouvong-entrance-2011.JPG",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/StadAnouvong-entrance-2011.JPG/960px-StadAnouvong-entrance-2011.JPG",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Vientiane_-_Chao_Anouvong_Statue_-_0010.jpg/960px-Vientiane_-_Chao_Anouvong_Statue_-_0010.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Chao_Anouvong_Park_2.jpg/960px-Chao_Anouvong_Park_2.jpg"
+          ],
+          "hours": "Targ ok. 18:00–22:00"
+        }
+      ],
+      "localTips": "Waluta: kip (LAK). Najlepiej mieć gotówkę, a w miastach przydają się też USD. Do świątyń zakryte ramiona i kolana. Woda tylko butelkowana. Wiza: eVisa przed wyjazdem lub visa on arrival na lotnisku w Vientiane (USD gotówką, zdjęcie).",
+      "returnTransport": null,
+      "food": [
+        {
+          "id": "f3-pho-zap",
+          "meal": "Lunch",
+          "name": "Pho Zap",
+          "address": "ຖະຫນົນ ໄຜ່ໜາມ, ບ. ສີສະເກດ",
+          "description": "Kultowa zupa pho, ogromne miski, a do niej świeże zioła i limonka. Najlepiej na późne śniadanie lub lunch.",
+          "hours": "codz. 7:00–15:00",
+          "hoursApprox": false,
+          "price": "$",
+          "lat": 17.964,
+          "lng": 102.6104,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pho%20Zap%2C%20Vientiane"
+        },
+        {
+          "id": "f3-kualao",
+          "meal": "Kolacja",
+          "name": "Kualao Restaurant",
+          "address": "ທະຫນົນສາມແສນໄທ, ບ. ຊຽງຍືນ",
+          "description": "Klasyczna kuchnia laotańska w starej willi, wieczorem z muzyką i tańcem. Dobre miejsce na pierwszą kolację: laap, tam mak hoong, kleisty ryż.",
+          "hours": "lunch i kolacja, ok. 11:00–22:00",
+          "hoursApprox": true,
+          "price": "$$",
+          "lat": 17.96481,
+          "lng": 102.61062,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kualao%20Restaurant%2C%20Vientiane"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "plane",
+          "from": "KUL",
+          "to": "VTE",
+          "dep": "07:10",
+          "arr": "08:50",
+          "info": "ok. 2 h 40 min (różnica czasu −1 h)",
+          "note": "Wyjazd z hotelu ok. 5:00"
+        }
+      ],
+      "date": "2026-12-22",
+      "short": "Vientiane",
+      "stay": {
+        "name": "Vientiane",
+        "lat": 17.964,
+        "lng": 102.608,
+        "note": "Hotel do uzupełnienia. Najwygodniej centrum (Chanthabouly), blisko Mekongu.",
+        "confirmed": false
+      }
+    },
+    {
+      "label": "Dzień 4 — 23 grudnia (środa) · Vientiane → Luang Prabang",
+      "daySummary": "Lot Lao Airlines QV101 Vientiane → Luang Prabang 11:30–12:20 (bezpośredni, 50 min). Lotnisko Wattay jest ok. 4 km od centrum, więc wyjazd z hotelu ok. 9:30, a rano jest czas na spokojne śniadanie. Z lotniska do hotelu Ammata Boutique Villa jest ok. 2 km (ok. 10 min). Zameldowanie od 13:30, więc w razie czego zostawcie bagaż w recepcji i idźcie na lunch do Joma (ok. 3 min pieszo). Potem spacer po półwyspie, potem Phou Si (wejdźcie przed 17:30, bo na zachód słońca robi się tłoczno) i nocny targ.",
+      "blocks": [
+        {
+          "id": "d4-phousi",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Wzgórze Phou Si",
+          "address": "Sisavangvong Rd, Luang Prabang",
+          "description": "328 schodów na szczyt w centrum starego miasta z małą świątynią i najlepszym widokiem na Mekong i Nam Khan. Klasyka na zachód słońca, więc bywa tłoczno: wejdźcie ok. 16:45.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wzg%C3%B3rze%20Phou%20Si%2019.89028%2C102.13694",
+          "lat": 19.89027778,
+          "lng": 102.13694444,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Mount_Phou_Si_from_the_Mekong.jpg/960px-Mount_Phou_Si_from_the_Mekong.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Mount_Phou_Si_from_the_Mekong.jpg/960px-Mount_Phou_Si_from_the_Mekong.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Phou_si_-_Mekong_River_-_Luang_Prabang_Laos_%E3%83%97%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%AE%E4%B8%98%E3%80%81%E3%83%A1%E3%82%B3%E3%83%B3%E5%B7%9D_%E3%83%A9%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%97%E3%83%A9%E3%83%90%E3%83%BC%E3%83%B3_DSCF6803.jpg/960px-Phou_si_-_Mekong_River_-_Luang_Prabang_Laos_%E3%83%97%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%AE%E4%B8%98%E3%80%81%E3%83%A1%E3%82%B3%E3%83%B3%E5%B7%9D_%E3%83%A9%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%97%E3%83%A9%E3%83%90%E3%83%BC%E3%83%B3_DSCF6803.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Wat_Chom_Si_stupa_%282009a%29.jpg/960px-Wat_Chom_Si_stupa_%282009a%29.jpg"
+          ],
+          "hours": "ok. 6:00–18:00",
+          "price": "ok. 30 000 LAK"
+        },
+        {
+          "id": "d4-night-market-lpq",
+          "type": "zwiedzanie",
+          "time": "Wieczor",
+          "name": "Nocny targ w Luang Prabang",
+          "address": "Sisavangvong Rd, Luang Prabang",
+          "description": "Codziennie wieczorem główna ulica zamienia się w targ rękodzieła pod czerwonymi daszkami. W bocznej uliczce jest bufet z laotańskim jedzeniem.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nocny%20targ%20w%20Luang%20Prabang%2019.89050%2C102.13600",
+          "lat": 19.8905,
+          "lng": 102.136,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Luang_Prabang_Night_Market_2016%283%29.jpg/960px-Luang_Prabang_Night_Market_2016%283%29.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Luang_Prabang_Night_Market_2016%283%29.jpg/960px-Luang_Prabang_Night_Market_2016%283%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Luang_Prabang_Night_Market_2016_%28HDR%29.jpg/960px-Luang_Prabang_Night_Market_2016_%28HDR%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Luang_Prabang_Night_Market_buffet.jpg/960px-Luang_Prabang_Night_Market_buffet.jpg"
+          ],
+          "hours": "ok. 17:00–22:00"
+        }
+      ],
+      "returnTransport": null,
+      "food": [
+        {
+          "id": "f4-joma-lpq",
+          "meal": "Lunch",
+          "name": "Joma Bakery Café",
+          "address": "Luang Prabang",
+          "description": "Piekarnia-kawiarnia w centrum: śniadania, kanapki, sałatki i dobra kawa przez cały dzień. Wygodna na szybki posiłek po przyjeździe albo przed wyjazdem.",
+          "hours": "codz. 6:00–21:00",
+          "hoursApprox": false,
+          "price": "$",
+          "lat": 19.89354,
+          "lng": 102.13946,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Joma%20Bakery%20Caf%C3%A9%2C%20Luang%20Prabang"
+        },
+        {
+          "id": "f4-dyen-sabai",
+          "meal": "Kolacja",
+          "name": "Dyen Sabai",
+          "address": "Kingkitsarath Road, ຊຽງທອງ",
+          "description": "Restauracja na drugim brzegu Nam Khan, w porze suchej przez bambusowy mostek. Słynie z laotańskiego grilla przy stole (sindad).",
+          "hours": "codz. 10:00–23:00",
+          "hoursApprox": false,
+          "price": "$$",
+          "lat": 19.8923,
+          "lng": 102.14101,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dyen%20Sabai%2C%20Luang%20Prabang"
+        },
+        {
+          "id": "f4-lpq-buffet",
+          "meal": "Street food",
+          "name": "Bufet przy nocnym targu",
+          "address": "Luang Prabang",
+          "description": "Wąska uliczka przy nocnym targu. Nakładacie talerz z wegetariańskiego bufetu za stałą cenę, obok jest grillowana ryba i szaszłyki.",
+          "hours": "ok. 17:00–22:00",
+          "hoursApprox": true,
+          "price": "$",
+          "lat": 19.8898,
+          "lng": 102.1351,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bufet%20przy%20nocnym%20targu%2C%20Luang%20Prabang"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "plane",
+          "from": "VTE",
+          "to": "LPQ",
+          "dep": "11:30",
+          "arr": "12:20",
+          "code": "QV101",
+          "info": "Lao Airlines · bezpośredni · 50 min",
+          "note": "Wyjazd z hotelu ok. 9:30. Z lotniska do hotelu Ammata ok. 10 min."
+        }
+      ],
+      "date": "2026-12-23",
+      "short": "L. Prabang",
+      "stay": {
+        "name": "Ammata Boutique Villa",
+        "address": "Kounxoau Road, Ban Wat Nong, Luang Prabang",
+        "lat": 19.89564,
+        "lng": 102.14027,
+        "note": "3 noce (23–26.12) · zarezerwowane",
+        "confirmed": true,
+        "description": "Kameralny hotel butikowy w stylu bed and breakfast: 19 klimatyzowanych pokoi, każdy urządzony inaczej, część z werandą. Ma ogród z tarasem, kawiarnię i bar. Stoi w spokojnej uliczce na półwyspie starego miasta, ok. 150 m od świątyni Wat Sene i blisko Mekongu, więc prawie wszystko z planu na te dni macie w zasięgu krótkiego spaceru.",
+        "facts": [
+          "Zameldowanie 13:30–22:00",
+          "Wymeldowanie do 11:30",
+          "Śniadanie 7:30–10:00",
+          "Wi-Fi",
+          "Recepcja 24 h",
+          "Przechowalnia bagażu",
+          "Pralnia",
+          "Brak basenu",
+          "Ocena 7,8/10 (40 opinii)"
+        ],
+        "walks": [
+          "Wat Xieng Thong i Tak Bat: ok. 5 min pieszo",
+          "Pałac Królewski i Phou Si: ok. 10 min",
+          "Nocny targ: ok. 10–12 min",
+          "Lotnisko: ok. 2 km, 10 min autem"
+        ],
+        "images": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Wat_Sensoukharam_%2833528300926%29.jpg/960px-Wat_Sensoukharam_%2833528300926%29.jpg",
+            "caption": "Wat Sene (Wat Sensoukharam), ok. 150 m od hotelu",
+            "credit": "Caitriana Nicholson, CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Wat_Sensoukharam_(33528300926).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg/960px-Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg",
+            "caption": "Wat Sene z bliska",
+            "credit": "McKay Savage, CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_(6582094539).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg/960px-20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg",
+            "caption": "Ulica Sakkaline, główna ulica półwyspu",
+            "credit": "Jakub Hałun, CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg/960px-The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg",
+            "caption": "Mekong przy Wat Xieng Thong, ok. 350 m od hotelu",
+            "credit": "shankar s., CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_(14418728169).jpg"
+          }
+        ],
+        "photosUrl": "https://www.google.com/maps/search/?api=1&query=Ammata+Boutique+Villa+Luang+Prabang",
+        "source": "Dane hotelu: check24.de, stan na 13.12.2026"
+      }
+    },
+    {
+      "label": "Dzień 5 — 24 grudnia (czwartek) · Luang Prabang · Wigilia",
+      "daySummary": "Pełny dzień w Luang Prabang: o świcie Tak Bat, potem pieszo po półwyspie starego miasta (UNESCO). Pałac Królewski i Wat Mai stoją obok siebie, a Wat Xieng Thong na końcu półwyspu. Popołudnie wolne przed wigilijną kolacją. W Laosie 24.12 to zwykły dzień, ale kilka restauracji w starym mieście ma świąteczne menu, więc stolik zarezerwujcie dzień wcześniej.",
+      "blocks": [
+        {
+          "id": "d5-tak-bat",
+          "type": "zwiedzanie",
+          "time": "Rano",
+          "name": "Tak Bat (poranne zbieranie jałmużny)",
+          "address": "Sakkaline Rd, Luang Prabang",
+          "description": "O świcie (ok. 5:30–6:30) setki mnichów w szafranowych szatach przechodzą ulicami, zbierając ryż. Obserwujcie w ciszy, z dystansu i bez lampy błyskowej; nie kupujcie ryżu od ulicznych sprzedawców tylko po to, by zrobić zdjęcie.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tak%20Bat%20%28poranne%20zbieranie%20ja%C5%82mu%C5%BCny%29%2019.89250%2C102.13830",
+          "lat": 19.8925,
+          "lng": 102.1383,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Another_wave_of_monks_comes_by_%2814625184281%29.jpg/960px-Another_wave_of_monks_comes_by_%2814625184281%29.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Another_wave_of_monks_comes_by_%2814625184281%29.jpg/960px-Another_wave_of_monks_comes_by_%2814625184281%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/The_monks_walk_silently_in_a_straight_line_%2814602582491%29.jpg/960px-The_monks_walk_silently_in_a_straight_line_%2814602582491%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/A_lady_offers_food_to_a_juvenile_monk_%2814419230798%29.jpg/960px-A_lady_offers_food_to_a_juvenile_monk_%2814419230798%29.jpg"
+          ],
+          "hours": "ok. 5:30–6:30"
+        },
+        {
+          "id": "d5-royal-palace",
+          "type": "zwiedzanie",
+          "time": "Przedpoludnie",
+          "name": "Pałac Królewski (Haw Kham)",
+          "address": "Sisavangvong Rd, Luang Prabang",
+          "description": "Dawna rezydencja królewska, dziś muzeum narodowe, z salą tronową wyłożoną lustrzaną mozaiką. Obowiązuje strój zakrywający ramiona i kolana, a torby zostawia się w szafce.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac%20Kr%C3%B3lewski%20%28Haw%20Kham%29%2019.89210%2C102.13560",
+          "lat": 19.8921,
+          "lng": 102.1356,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Haw_Kham_palace_%28August_2009%29.jpg/960px-Haw_Kham_palace_%28August_2009%29.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Haw_Kham_palace_%28August_2009%29.jpg/960px-Haw_Kham_palace_%28August_2009%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/20171111_Luang_Prabang_National_Museum_1327_DxO.jpg/960px-20171111_Luang_Prabang_National_Museum_1327_DxO.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Buddhist_temple_at_Royal_Palace_in_Luang_Prabang.jpg/960px-Buddhist_temple_at_Royal_Palace_in_Luang_Prabang.jpg"
+          ],
+          "hours": "8:00–11:30, 13:30–16:00 (wt zamknięte)",
+          "price": "ok. 30 000 LAK"
+        },
+        {
+          "id": "d5-wat-mai",
+          "type": "zwiedzanie",
+          "time": "Przedpoludnie",
+          "name": "Wat Mai",
+          "address": "Sisavangvong Rd, Luang Prabang",
+          "description": "Świątynia z pięciopoziomowym dachem i złoconą fasadą z płaskorzeźbami. Sąsiaduje z Pałacem Królewskim.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wat%20Mai%2019.89056%2C102.13472",
+          "lat": 19.89055556,
+          "lng": 102.13472222,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Front_view_of_Wat_Mai_Suwannaphumaham_Buddhist_temple_at_blue_hour_in_Luang_Prabang_Laos.jpg/960px-Front_view_of_Wat_Mai_Suwannaphumaham_Buddhist_temple_at_blue_hour_in_Luang_Prabang_Laos.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Front_view_of_Wat_Mai_Suwannaphumaham_Buddhist_temple_at_blue_hour_in_Luang_Prabang_Laos.jpg/960px-Front_view_of_Wat_Mai_Suwannaphumaham_Buddhist_temple_at_blue_hour_in_Luang_Prabang_Laos.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/a/a5/LuangPrabang_VatMay1_tango7174.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/5/5a/LuangPrabang_VatMay2_tango7174.jpg"
+          ],
+          "hours": "8:00–17:00",
+          "price": "ok. 20 000 LAK"
+        },
+        {
+          "id": "d5-xieng-thong",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Wat Xieng Thong",
+          "address": "Sakkaline Rd, Luang Prabang",
+          "description": "Najpiękniejsza świątynia Laosu (1560) z nisko opadającymi dachami i mozaiką „drzewa życia” na tylnej ścianie. Na czubku półwyspu, w miejscu, gdzie Nam Khan wpada do Mekongu.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wat%20Xieng%20Thong%2019.89750%2C102.14306",
+          "lat": 19.8975,
+          "lng": 102.14305556,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg/960px-Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg/960px-Temple_Wat_Xieng_Thong_-_Luang_Prabang_-_Laos.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/20191212_Wat_Xieng_Thong_Buddhist_statue-1.jpg/960px-20191212_Wat_Xieng_Thong_Buddhist_statue-1.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/20191212_Wat_Xieng_Thong_Buddhist_statue-2.jpg/960px-20191212_Wat_Xieng_Thong_Buddhist_statue-2.jpg"
+          ],
+          "hours": "8:00–17:00",
+          "price": "ok. 30 000 LAK"
+        }
+      ],
+      "localTips": "Do świątyń i Pałacu: zakryte ramiona i kolana, buty zdejmuje się przed wejściem do sal. Mnichów się nie dotyka, a kobiety nie podają im rzeczy do ręki. Grudniowe poranki są chłodne (ok. 12–15°C), dni słoneczne (ok. 27°C).",
+      "returnTransport": null,
+      "food": [
+        {
+          "id": "f5-le-banneton",
+          "meal": "Śniadanie",
+          "name": "Le Banneton",
+          "address": "46, ຖະຫນົນ ສັກກະລິນ",
+          "description": "Francuska piekarnia: croissanty, bagietki, kawa. Idealna na śniadanie po porannym Tak Bat.",
+          "hours": "codz. 6:00–21:00 (wt do 18:00)",
+          "hoursApprox": false,
+          "price": "$",
+          "lat": 19.89576,
+          "lng": 102.14259,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20Banneton%2C%20Luang%20Prabang"
+        },
+        {
+          "id": "f5-manda",
+          "meal": "Kolacja",
+          "name": "Manda de Laos",
+          "address": "10, ຖະໜົນ ໂພທິສະລາຊ",
+          "description": "Elegancka kolacja przy stawach z liliami i świecach. Dobra na wieczór świąteczny. Rezerwujcie z wyprzedzeniem.",
+          "hours": "codz. 12:00–15:00, 18:00–22:30",
+          "hoursApprox": false,
+          "price": "$$$",
+          "lat": 19.88526,
+          "lng": 102.12998,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Manda%20de%20Laos%2C%20Luang%20Prabang"
+        }
+      ],
+      "legs": [],
+      "date": "2026-12-24",
+      "short": "L. Prabang",
+      "stay": {
+        "name": "Ammata Boutique Villa",
+        "address": "Kounxoau Road, Ban Wat Nong, Luang Prabang",
+        "lat": 19.89564,
+        "lng": 102.14027,
+        "note": "3 noce (23–26.12) · zarezerwowane",
+        "confirmed": true,
+        "description": "Kameralny hotel butikowy w stylu bed and breakfast: 19 klimatyzowanych pokoi, każdy urządzony inaczej, część z werandą. Ma ogród z tarasem, kawiarnię i bar. Stoi w spokojnej uliczce na półwyspie starego miasta, ok. 150 m od świątyni Wat Sene i blisko Mekongu, więc prawie wszystko z planu na te dni macie w zasięgu krótkiego spaceru.",
+        "facts": [
+          "Zameldowanie 13:30–22:00",
+          "Wymeldowanie do 11:30",
+          "Śniadanie 7:30–10:00",
+          "Wi-Fi",
+          "Recepcja 24 h",
+          "Przechowalnia bagażu",
+          "Pralnia",
+          "Brak basenu",
+          "Ocena 7,8/10 (40 opinii)"
+        ],
+        "walks": [
+          "Wat Xieng Thong i Tak Bat: ok. 5 min pieszo",
+          "Pałac Królewski i Phou Si: ok. 10 min",
+          "Nocny targ: ok. 10–12 min",
+          "Lotnisko: ok. 2 km, 10 min autem"
+        ],
+        "images": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Wat_Sensoukharam_%2833528300926%29.jpg/960px-Wat_Sensoukharam_%2833528300926%29.jpg",
+            "caption": "Wat Sene (Wat Sensoukharam), ok. 150 m od hotelu",
+            "credit": "Caitriana Nicholson, CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Wat_Sensoukharam_(33528300926).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg/960px-Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg",
+            "caption": "Wat Sene z bliska",
+            "credit": "McKay Savage, CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_(6582094539).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg/960px-20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg",
+            "caption": "Ulica Sakkaline, główna ulica półwyspu",
+            "credit": "Jakub Hałun, CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg/960px-The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg",
+            "caption": "Mekong przy Wat Xieng Thong, ok. 350 m od hotelu",
+            "credit": "shankar s., CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_(14418728169).jpg"
+          }
+        ],
+        "photosUrl": "https://www.google.com/maps/search/?api=1&query=Ammata+Boutique+Villa+Luang+Prabang",
+        "source": "Dane hotelu: check24.de, stan na 13.12.2026"
+      }
+    },
+    {
+      "label": "Dzień 6 — 25 grudnia (piątek) · Luang Prabang · Boże Narodzenie",
+      "daySummary": "Wycieczka do wodospadów Kuang Si (ok. 45–60 min). Wyjedźcie ok. 8:00, przed grupami. Na miejscu ok. 3 h, kąpiel w dolnych basenach i ośrodek niedźwiedzi. Popołudnie i wieczór na spokojnie nad Mekongiem.",
+      "blocks": [
+        {
+          "id": "d6-kuang-si",
+          "type": "zwiedzanie",
+          "time": "Przedpoludnie",
+          "name": "Wodospady Kuang Si",
+          "address": "ok. 30 km na południe od Luang Prabang",
+          "description": "Turkusowe, kaskadowe baseny w dżungli i główny 60-metrowy wodospad. Przy wejściu jest ośrodek ratowania niedźwiedzi księżycowych. W grudniu woda jest zimna, ale da się pływać w wyznaczonych miejscach. Zabierzcie strój i ręcznik.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wodospady%20Kuang%20Si%2019.74917%2C101.99167",
+          "lat": 19.74916667,
+          "lng": 101.99166667,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/The_river_of_Kuang_si_waterfalls.jpg/960px-The_river_of_Kuang_si_waterfalls.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/The_river_of_Kuang_si_waterfalls.jpg/960px-The_river_of_Kuang_si_waterfalls.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Kuang_Si_Falls_and_a_turquoise_water_pool_in_Luang_Prabang_province_Laos.jpg/960px-Kuang_Si_Falls_and_a_turquoise_water_pool_in_Luang_Prabang_province_Laos.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kuang_Si_Falls_and_its_emerald_water_pools_in_Luang_Prabang_province_Laos.jpg/960px-Kuang_Si_Falls_and_its_emerald_water_pools_in_Luang_Prabang_province_Laos.jpg"
+          ],
+          "hours": "8:00–17:30",
+          "price": "ok. 60 000 LAK"
+        }
+      ],
+      "returnTransport": {
+        "summary": "Van lub tuk-tuk w obie strony ok. 45–60 min. Umówcie godzinę powrotu z kierowcą (zwykle 3 h na miejscu)."
+      },
+      "food": [
+        {
+          "id": "f6-saffron",
+          "meal": "Kawa",
+          "name": "Saffron Coffee",
+          "address": "Luang Prabang",
+          "description": "Kawa z lokalnych plantacji górskich nad samym Mekongiem. Mają też dobre śniadania i ciasta.",
+          "hours": "pn–pt 7:00–18:45, sb–nd 7:30–17:30",
+          "hoursApprox": false,
+          "price": "$",
+          "lat": 19.89516,
+          "lng": 102.13839,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Saffron%20Coffee%2C%20Luang%20Prabang"
+        },
+        {
+          "id": "f6-khaiphaen",
+          "meal": "Lunch",
+          "name": "Khaiphaen",
+          "address": "ຖະໜົນ ໂຊຕິກຸມມານ, ຈູມຄ້ອງ",
+          "description": "Restauracja szkoleniowa dla młodzieży (Friends International). Świetna, nowoczesna kuchnia laotańska i dobry cel.",
+          "hours": "pn–sb 11:00–21:00",
+          "hoursApprox": false,
+          "price": "$$",
+          "lat": 19.89347,
+          "lng": 102.13659,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Khaiphaen%2C%20Luang%20Prabang"
+        },
+        {
+          "id": "f6-bouang",
+          "meal": "Kolacja",
+          "name": "Bouang Asian Eatery",
+          "address": "Sisavangvong Road, ຕະຫຼາດກາງຄືນ",
+          "description": "Azjatycka fusion w kameralnym lokalu w starym mieście. Lubiana za koktajle i kreatywne laotańskie dania.",
+          "hours": "codz. 11:30–14:30, 18:00–21:30",
+          "hoursApprox": false,
+          "price": "$$",
+          "lat": 19.89259,
+          "lng": 102.13821,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bouang%20Asian%20Eatery%2C%20Luang%20Prabang"
+        }
+      ],
+      "legs": [],
+      "date": "2026-12-25",
+      "short": "L. Prabang",
+      "stay": {
+        "name": "Ammata Boutique Villa",
+        "address": "Kounxoau Road, Ban Wat Nong, Luang Prabang",
+        "lat": 19.89564,
+        "lng": 102.14027,
+        "note": "3 noce (23–26.12) · zarezerwowane",
+        "confirmed": true,
+        "description": "Kameralny hotel butikowy w stylu bed and breakfast: 19 klimatyzowanych pokoi, każdy urządzony inaczej, część z werandą. Ma ogród z tarasem, kawiarnię i bar. Stoi w spokojnej uliczce na półwyspie starego miasta, ok. 150 m od świątyni Wat Sene i blisko Mekongu, więc prawie wszystko z planu na te dni macie w zasięgu krótkiego spaceru.",
+        "facts": [
+          "Zameldowanie 13:30–22:00",
+          "Wymeldowanie do 11:30",
+          "Śniadanie 7:30–10:00",
+          "Wi-Fi",
+          "Recepcja 24 h",
+          "Przechowalnia bagażu",
+          "Pralnia",
+          "Brak basenu",
+          "Ocena 7,8/10 (40 opinii)"
+        ],
+        "walks": [
+          "Wat Xieng Thong i Tak Bat: ok. 5 min pieszo",
+          "Pałac Królewski i Phou Si: ok. 10 min",
+          "Nocny targ: ok. 10–12 min",
+          "Lotnisko: ok. 2 km, 10 min autem"
+        ],
+        "images": [
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Wat_Sensoukharam_%2833528300926%29.jpg/960px-Wat_Sensoukharam_%2833528300926%29.jpg",
+            "caption": "Wat Sene (Wat Sensoukharam), ok. 150 m od hotelu",
+            "credit": "Caitriana Nicholson, CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Wat_Sensoukharam_(33528300926).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg/960px-Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_%286582094539%29.jpg",
+            "caption": "Wat Sene z bliska",
+            "credit": "McKay Savage, CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Laos_-_Luang_Prabang_50_-_Wat_Sensoukharam_(6582094539).jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg/960px-20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg",
+            "caption": "Ulica Sakkaline, główna ulica półwyspu",
+            "credit": "Jakub Hałun, CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:20171111_Sakkaline_Road_Luang_Prabang_1301_DxO.jpg"
+          },
+          {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg/960px-The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_%2814418728169%29.jpg",
+            "caption": "Mekong przy Wat Xieng Thong, ok. 350 m od hotelu",
+            "credit": "shankar s., CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:The_mighty_Mekong_seen_from_the_rear_entrance_of_Wat_Xieng_Thong_(14418728169).jpg"
+          }
+        ],
+        "photosUrl": "https://www.google.com/maps/search/?api=1&query=Ammata+Boutique+Villa+Luang+Prabang",
+        "source": "Dane hotelu: check24.de, stan na 13.12.2026"
+      }
+    },
+    {
+      "label": "Dzień 7 — 26 grudnia (sobota) · Luang Prabang → Nong Khiaw",
+      "daySummary": "Przejazd do Nong Khiaw (142 km; w dokumencie 2 h 5 min, realnie 3–4 h krętą drogą). Ok. 30 min od Luang Prabang zróbcie postój w Ban Xang Hai i przepłyńcie łódką do jaskiń Pak Ou (ok. 1,5 h). Wieczorem zachód słońca z mostu w Nong Khiaw. Nocleg w Nong Khiaw (do uzupełnienia).",
+      "blocks": [
+        {
+          "id": "d7-pak-ou",
+          "type": "zwiedzanie",
+          "time": "Przedpoludnie",
+          "name": "Jaskinie Pak Ou",
+          "address": "Ujście Nam Ou do Mekongu, ok. 25 km na północ",
+          "description": "Dwie jaskinie w klifie nad Mekongiem wypełnione tysiącami starych figurek Buddy. Po drodze leży wioska Ban Xang Hai (laotańska whisky lao-lao), skąd łódka przewozi na drugi brzeg w kilka minut.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jaskinie%20Pak%20Ou%2020.04870%2C102.21050",
+          "lat": 20.0487,
+          "lng": 102.2105,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pak-Ou-Caves-2017.jpg/960px-Pak-Ou-Caves-2017.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pak-Ou-Caves-2017.jpg/960px-Pak-Ou-Caves-2017.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Pak_Ou_Caves_%E3%83%91%E3%83%BC%E3%82%AF%E3%82%A6%E3%83%BC%E6%B4%9E%E7%AA%9F_DSCF7360.jpg/960px-Pak_Ou_Caves_%E3%83%91%E3%83%BC%E3%82%AF%E3%82%A6%E3%83%BC%E6%B4%9E%E7%AA%9F_DSCF7360.jpg"
+          ],
+          "hours": "8:00–17:00",
+          "price": "ok. 30 000 LAK + łódka"
+        },
+        {
+          "id": "d7-nk-bridge",
+          "type": "zwiedzanie",
+          "time": "Wieczor",
+          "name": "Most na Nam Ou i centrum Nong Khiaw",
+          "address": "Nong Khiaw, prowincja Luang Prabang",
+          "description": "Wioska między wapiennymi szczytami nad rzeką Nam Ou. Z mostu rozciąga się najsłynniejszy widok w okolicy, idealny o zachodzie słońca. Wieczorem kolacja w knajpkach przy brzegu.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Most%20na%20Nam%20Ou%20i%20centrum%20Nong%20Khiaw%2020.57129%2C102.61146",
+          "lat": 20.57128611,
+          "lng": 102.61145556,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Nong_Khiaw_pano%284%29.jpg/960px-Nong_Khiaw_pano%284%29.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Nong_Khiaw_pano%284%29.jpg/960px-Nong_Khiaw_pano%284%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bridge_at_Nong_Khiaw_-_panoramio.jpg/960px-Bridge_at_Nong_Khiaw_-_panoramio.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Nong_Khiaw-12-Boote-gje.jpg/960px-Nong_Khiaw-12-Boote-gje.jpg"
+          ],
+          "hours": "Całodobowo"
+        }
+      ],
+      "localTips": "W Nong Khiaw płaci się głównie gotówką, więc weźcie zapas kipów z Luang Prabang. Poranki są chłodne i mgliste: przyda się polar i czołówka na trekking.",
+      "returnTransport": null,
+      "food": [
+        {
+          "id": "f7-joma-lpq",
+          "meal": "Śniadanie",
+          "name": "Joma Bakery Café",
+          "address": "Luang Prabang",
+          "description": "Piekarnia-kawiarnia w centrum: śniadania, kanapki, sałatki i dobra kawa przez cały dzień. Wygodna na szybki posiłek po przyjeździe albo przed wyjazdem.",
+          "hours": "codz. 6:00–21:00",
+          "hoursApprox": false,
+          "price": "$",
+          "lat": 19.89354,
+          "lng": 102.13946,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Joma%20Bakery%20Caf%C3%A9%2C%20Luang%20Prabang"
+        },
+        {
+          "id": "f7-coco-home",
+          "meal": "Kolacja",
+          "name": "Coco Home",
+          "address": "1C, ປາກບາກ",
+          "description": "Ogródek z kuchnią laotańską i zachodnią, jedno z ulubionych miejsc podróżnych w wiosce.",
+          "hours": "codz. 9:00–22:00",
+          "hoursApprox": false,
+          "price": "$",
+          "lat": 20.57122,
+          "lng": 102.61418,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Coco%20Home%2C%20Nong%20Khiaw"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "car",
+          "from": "Luang Prabang",
+          "to": "Nong Khiaw",
+          "info": "Van lub kierowca ok. 3–4 h",
+          "note": "Postój w Ban Xang Hai i łódka do jaskiń Pak Ou"
+        }
+      ],
+      "date": "2026-12-26",
+      "short": "Nong Khiaw",
+      "stay": {
+        "name": "Nong Khiaw",
+        "lat": 20.5705,
+        "lng": 102.6125,
+        "note": "Hotel do uzupełnienia. Bungalowy nad Nam Ou po obu stronach mostu.",
+        "confirmed": false
+      }
+    },
+    {
+      "label": "Dzień 8 — 27 grudnia (niedziela) · Nong Khiaw",
+      "daySummary": "Wyjście na Pha Daeng przed świtem (start ok. 5:30 z czołówkami, na górze wschód słońca i mgły w dolinie), potem śniadanie i odpoczynek. Po południu spacer lub rower do jaskiń Tham Pha Tok. Alternatywy na mapie Odkryj: łódź do Muang Ngoi Neua albo całodniowy trekking 100 Wodospadów.",
+      "blocks": [
+        {
+          "id": "d8-pha-daeng",
+          "type": "zwiedzanie",
+          "time": "Rano",
+          "name": "Punkt widokowy Pha Daeng",
+          "address": "Szlak od strony Ban Sop Houn, Nong Khiaw",
+          "description": "Strome podejście (ok. 1–1,5 h, ok. 400 m w górę) do szczytu z widokiem na dolinę Nam Ou. Wyjście przed świtem daje „morze chmur” nad rzeką, typowe dla grudniowych poranków. Potrzebne czołówki, dobre buty i woda.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Punkt%20widokowy%20Pha%20Daeng%2020.56890%2C102.62280",
+          "lat": 20.5689,
+          "lng": 102.6228,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Nong_Khiaw_at_sunset.jpg/960px-Nong_Khiaw_at_sunset.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Nong_Khiaw_at_sunset.jpg/960px-Nong_Khiaw_at_sunset.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nong_Khiaw_Pier.jpg/960px-Nong_Khiaw_Pier.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/View_of_Nong_Khiaw_2.jpg/960px-View_of_Nong_Khiaw_2.jpg"
+          ],
+          "hours": "Kasa szlaku od ok. 5:00",
+          "price": "ok. 20 000–30 000 LAK"
+        },
+        {
+          "id": "d8-pha-tok",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Jaskinie Tham Pha Tok",
+          "address": "ok. 2,5 km na wschód od mostu",
+          "description": "Jaskinie, w których mieszkańcy ukrywali się podczas bombardowań w czasie wojny w Wietnamie; w środku działały nawet bank i szpital. Krótki spacer lub rower z wioski. Przyda się latarka.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jaskinie%20Tham%20Pha%20Tok%2020.55910%2C102.63060",
+          "lat": 20.5591,
+          "lng": 102.6306,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Mountain_near_Nong_Khiaw.jpg/960px-Mountain_near_Nong_Khiaw.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Mountain_near_Nong_Khiaw.jpg/960px-Mountain_near_Nong_Khiaw.jpg"
+          ],
+          "hours": "ok. 7:00–17:00",
+          "price": "ok. 10 000 LAK"
+        },
+        {
+          "id": "d8-tad-mok",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Wodospad Tad Mok",
+          "address": "Łodzią w górę Nam Ou do wioski Sop Keng, dalej pieszo",
+          "description": "Łódź z przystani w Nong Khiaw w górę Nam Ou, potem ok. 30–60 min spaceru przez wioskę i pola ryżowe, ostatni odcinek korytem strumienia. Na końcu kaskada z basenem do kąpieli. Agencje łączą to z Muang Ngoi i kajakami. Weźcie buty do wody i strój kąpielowy.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wodospad%20Tad%20Mok%2020.64144%2C102.67447",
+          "lat": 20.64144,
+          "lng": 102.67447,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Nam_ou_1.jpg/960px-Nam_ou_1.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Nam_ou_1.jpg/960px-Nam_ou_1.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Nam_Ou-Bootsfahrt-12-gje.jpg/960px-Nam_Ou-Bootsfahrt-12-gje.jpg"
+          ],
+          "hours": "Pół dnia",
+          "price": "Łódź czarterowa albo wycieczka z agencji",
+          "optional": true,
+          "proposal": "Zamiast jaskiń Pha Tok: pół dnia łodzią i pieszo. Agencje przy moście łączą to z kajakami na Nam Ou."
+        }
+      ],
+      "returnTransport": null,
+      "food": [
+        {
+          "id": "f8-deen",
+          "meal": "Lunch",
+          "name": "Deen Indian Restaurant",
+          "address": "1C, Nongian",
+          "description": "Zaskakująco dobre indyjskie curry, dal i naan. Sycące po wejściu na punkt widokowy.",
+          "hours": "ok. 8:00–22:00",
+          "hoursApprox": true,
+          "price": "$",
+          "lat": 20.5696,
+          "lng": 102.61739,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Deen%20Indian%20Restaurant%2C%20Nong%20Khiaw"
+        },
+        {
+          "id": "f8-mandala-ou",
+          "meal": "Kolacja",
+          "name": "Mandala Ou (restauracja)",
+          "address": "1C, ປາກບາກ",
+          "description": "Restauracja resortu nad Nam Ou z widokiem na krasowe szczyty, najlepsza o zachodzie słońca.",
+          "hours": "ok. 7:00–21:30",
+          "hoursApprox": true,
+          "price": "$$",
+          "lat": 20.57345,
+          "lng": 102.60533,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mandala%20Ou%20%28restauracja%29%2C%20Nong%20Khiaw"
+        }
+      ],
+      "legs": [],
+      "date": "2026-12-27",
+      "short": "Nong Khiaw",
+      "stay": {
+        "name": "Nong Khiaw",
+        "lat": 20.5705,
+        "lng": 102.6125,
+        "note": "Hotel do uzupełnienia. Bungalowy nad Nam Ou po obu stronach mostu.",
+        "confirmed": false
+      }
+    },
+    {
+      "label": "Dzień 9 — 28 grudnia (poniedziałek) · Nong Khiaw → Vang Vieng",
+      "daySummary": "Najdłuższy przejazd wyjazdu. W dokumencie jest 4 h 34 min (319 km), ale drogą przez góry to realnie 7–9 h. Szybciej: van lub taxi z Nong Khiaw do Luang Prabang (ok. 3 h), potem pociąg do Vang Vieng (ok. 1 h; bilety w aplikacji LCR Ticket). Wieczorem zachód słońca nad Nam Song. Nocleg w Vang Vieng (do uzupełnienia).",
+      "blocks": [
+        {
+          "id": "d9-vv-river",
+          "type": "zwiedzanie",
+          "time": "Wieczor",
+          "name": "Zachód słońca nad Nam Song",
+          "address": "Brzeg rzeki Nam Song, Vang Vieng",
+          "description": "Bambusowe mostki i bary na brzegu Nam Song z widokiem na krasowe góry. Zachód słońca w Vang Vieng to stały punkt dnia. Na drugi brzeg przechodzi się mostkiem za kilka tysięcy kipów.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Zach%C3%B3d%20s%C5%82o%C5%84ca%20nad%20Nam%20Song%2018.92667%2C102.44944",
+          "lat": 18.92666667,
+          "lng": 102.44944444,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/VientianeProvince_VangVieng9_tango7174.jpg/960px-VientianeProvince_VangVieng9_tango7174.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/VientianeProvince_VangVieng9_tango7174.jpg/960px-VientianeProvince_VangVieng9_tango7174.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Green_karst_peaks_seen_from_the_top_of_Mount_Nam_Xay_a_sunny_morning_during_the_monsoon_Vang_Vieng_Laos.jpg/960px-Green_karst_peaks_seen_from_the_top_of_Mount_Nam_Xay_a_sunny_morning_during_the_monsoon_Vang_Vieng_Laos.jpg"
+          ],
+          "hours": "Zachód ok. 17:40"
+        }
+      ],
+      "returnTransport": null,
+      "food": [
+        {
+          "id": "f9-coco-home",
+          "meal": "Śniadanie",
+          "name": "Coco Home",
+          "address": "1C, ປາກບາກ",
+          "description": "Ogródek z kuchnią laotańską i zachodnią, jedno z ulubionych miejsc podróżnych w wiosce.",
+          "hours": "codz. 9:00–22:00",
+          "hoursApprox": false,
+          "price": "$",
+          "lat": 20.57122,
+          "lng": 102.61418,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Coco%20Home%2C%20Nong%20Khiaw"
+        },
+        {
+          "id": "f9-veggie-tables",
+          "meal": "Kolacja",
+          "name": "Veggie Tables",
+          "address": "13N, ວັງວຽງ",
+          "description": "Wegetariańska kuchnia azjatycka i zachodnia, świeża i lekka. Miła odmiana po dniach z grillem.",
+          "hours": "codz. 8:00–22:00",
+          "hoursApprox": false,
+          "price": "$",
+          "lat": 18.92616,
+          "lng": 102.44946,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Veggie%20Tables%2C%20Vang%20Vieng"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "car",
+          "from": "Nong Khiaw",
+          "to": "Luang Prabang",
+          "info": "Van ok. 3 h"
+        },
+        {
+          "mode": "train",
+          "from": "Luang Prabang",
+          "to": "Vang Vieng",
+          "info": "Pociąg Laos–Chiny ok. 1 h",
+          "note": "Alternatywa: cała trasa drogą 7–9 h"
+        }
+      ],
+      "date": "2026-12-28",
+      "short": "Vang Vieng",
+      "stay": {
+        "name": "Vang Vieng",
+        "lat": 18.923,
+        "lng": 102.447,
+        "note": "Hotel do uzupełnienia. Najlepiej przy rzece Nam Song.",
+        "confirmed": false
+      }
+    },
+    {
+      "label": "Dzień 10 — 29 grudnia (wtorek) · Vang Vieng",
+      "daySummary": "Dla chętnych lot balonem o świcie (rezerwacja dzień wcześniej), potem jaskinia Tham Chang na skraju miasta. Po południu Blue Lagoon 1 z jaskinią Tham Phu Kham albo spływ kajakiem po Nam Song (mapa Odkryj).",
+      "blocks": [
+        {
+          "id": "d10-balloon",
+          "type": "zwiedzanie",
+          "time": "Rano",
+          "name": "Lot balonem nad Vang Vieng",
+          "address": "Start: okolice lotniska w Vang Vieng",
+          "description": "Poranny lot (ok. 40 min) nad krasowymi szczytami i rzeką. W grudniu poranki bywają mgliste, a widoki bajkowe. Rezerwacja przez hotel lub agencję dzień wcześniej.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lot%20balonem%20nad%20Vang%20Vieng%2018.92550%2C102.44700",
+          "lat": 18.9255,
+          "lng": 102.447,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Vang_Vieng_-_Hot_Air_Balloon_%2824202336580%29.jpg/960px-Vang_Vieng_-_Hot_Air_Balloon_%2824202336580%29.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Vang_Vieng_-_Hot_Air_Balloon_%2824202336580%29.jpg/960px-Vang_Vieng_-_Hot_Air_Balloon_%2824202336580%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Vang_Vieng_-_Hot_Air_Balloon_%2824389608792%29.jpg/960px-Vang_Vieng_-_Hot_Air_Balloon_%2824389608792%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Vang_Vieng_-_Hot_Air_Balloon_%2823871064013%29.jpg/960px-Vang_Vieng_-_Hot_Air_Balloon_%2823871064013%29.jpg"
+          ],
+          "hours": "Start ok. 6:30",
+          "price": "ok. 90–120 USD/os."
+        },
+        {
+          "id": "d10-tham-chang",
+          "type": "zwiedzanie",
+          "time": "Przedpoludnie",
+          "name": "Jaskinia Tham Chang",
+          "address": "Południowa część Vang Vieng, przez mostek",
+          "description": "Duża jaskinia w ścianie wapiennej tuż za miastem, z punktem widokowym na dolinę i źródłem u stóp, w którym można się wykąpać. Na wizytę wystarczy godzina.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jaskinia%20Tham%20Chang%2018.90932%2C102.44211",
+          "lat": 18.9093174,
+          "lng": 102.4421104,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/VientianeProvince_VangVieng_ThamJang4_tango7174.jpg",
+          "images": [
+            "https://upload.wikimedia.org/wikipedia/commons/e/e3/VientianeProvince_VangVieng_ThamJang4_tango7174.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Tham_Jang_entrance.jpg/960px-Tham_Jang_entrance.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Tham_Jang_6.jpg/960px-Tham_Jang_6.jpg"
+          ],
+          "hours": "8:00–16:30",
+          "price": "ok. 15 000 LAK + mostek"
+        },
+        {
+          "id": "d10-nam-xay",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Punkt widokowy Nam Xay",
+          "address": "ok. 10 km na zachód od Vang Vieng, ok. 1,5 km od Blue Lagoon 1",
+          "description": "Słynny szczyt z motocyklem na skale i panoramą krasowych gór nad polami ryżowymi. Stromo i kamieniście, ok. 30 min w górę. Łatwo połączyć z Blue Lagoon 1, który jest tuż obok.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Punkt%20widokowy%20Nam%20Xay%2018.92368%2C102.38678",
+          "lat": 18.92368,
+          "lng": 102.38678,
+          "imageUrl": null,
+          "images": [],
+          "hours": "ok. 6:00–17:30 (ostatnie wejście)",
+          "price": "ok. 10 000–20 000 LAK",
+          "optional": true,
+          "proposal": "Po drodze do Blue Lagoon 1, ok. 1,5 km wcześniej: ok. 1–1,5 h z wejściem i zejściem. Najlepiej przed kąpielą."
+        },
+        {
+          "id": "d10-blue-lagoon",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Blue Lagoon 1 i jaskinia Tham Phu Kham",
+          "address": "ok. 7 km na zachód od Vang Vieng",
+          "description": "Turkusowe oczko wodne z drzewem do skoków, a nad nim stromy szlak (ok. 15 min) do jaskini z leżącym Buddą. Dojazd skuterem, buggy lub tuk-tukiem przez pola ryżowe.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Blue%20Lagoon%201%20i%20jaskinia%20Tham%20Phu%20Kham%2018.92747%2C102.39647",
+          "lat": 18.927471,
+          "lng": 102.3964672,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Blue_Lagoon_at_Vang_Vieng_-_panoramio.jpg/960px-Blue_Lagoon_at_Vang_Vieng_-_panoramio.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Blue_Lagoon_at_Vang_Vieng_-_panoramio.jpg/960px-Blue_Lagoon_at_Vang_Vieng_-_panoramio.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Blue_Lagoon_Vang_Vieng.jpg/960px-Blue_Lagoon_Vang_Vieng.jpg"
+          ],
+          "hours": "8:00–17:00",
+          "price": "ok. 20 000 LAK"
+        }
+      ],
+      "returnTransport": {
+        "summary": "Tuk-tuk/buggy ok. 20 min w jedną stronę. Umówcie powrót z kierowcą."
+      },
+      "food": [
+        {
+          "id": "f10-organic-farm",
+          "meal": "Lunch",
+          "name": "Vang Vieng Organic Farm",
+          "address": "13N, Nakkhae",
+          "description": "Farma morwy ok. 4 km na północ: naleśniki z morwą i koktajle z morwy, z widokiem na rzekę.",
+          "hours": "ok. 7:00–21:00",
+          "hoursApprox": true,
+          "price": "$",
+          "lat": 18.9613,
+          "lng": 102.44439,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Vang%20Vieng%20Organic%20Farm%2C%20Vang%20Vieng"
+        }
+      ],
+      "legs": [],
+      "date": "2026-12-29",
+      "short": "Vang Vieng",
+      "stay": {
+        "name": "Vang Vieng",
+        "lat": 18.923,
+        "lng": 102.447,
+        "note": "Hotel do uzupełnienia. Najlepiej przy rzece Nam Song.",
+        "confirmed": false
+      }
+    },
+    {
+      "label": "Dzień 11 — 30 grudnia (środa) · Vang Vieng → Vientiane",
+      "daySummary": "Przejazd do Vientiane: pociąg ok. 1 h albo autostrada ok. 1,5–2 h. Po południu Pha That Luang (do 16:00) i COPE, wieczorem That Dam i kolacja nad Mekongiem. Nocleg w Vientiane (do uzupełnienia), najlepiej w centrum, bo rano lot.",
+      "blocks": [
+        {
+          "id": "d11-that-luang",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Pha That Luang",
+          "address": "That Luang Rd, Vientiane",
+          "description": "Złota stupa, najważniejszy zabytek i symbol Laosu, pokazana w godle państwa. Wokół stoją dwie świątynie z barwnymi malowidłami i leżący Budda. W świątyniach ramiona i kolana muszą być zakryte.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pha%20That%20Luang%2017.97617%2C102.63425",
+          "lat": 17.97616667,
+          "lng": 102.63425,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pha_That_Luang%2C_July_2023.jpg/960px-Pha_That_Luang%2C_July_2023.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pha_That_Luang%2C_July_2023.jpg/960px-Pha_That_Luang%2C_July_2023.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Naga_pha_that_luang1.jpg/960px-Naga_pha_that_luang1.jpg"
+          ],
+          "hours": "8:00–12:00, 13:00–16:00",
+          "price": "ok. 30 000 LAK"
+        },
+        {
+          "id": "d11-cope",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "COPE Visitor Centre",
+          "address": "Khouvieng Rd, Vientiane",
+          "description": "Poruszająca, bardzo dobrze przygotowana wystawa o niewybuchach z wojny w Wietnamie (Laos to najmocniej zbombardowany kraj świata) i o protezach dla ofiar. Ok. 1 h, wstęp za darmo, warto zostawić datek.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=COPE%20Visitor%20Centre%2017.95795%2C102.62032",
+          "lat": 17.957954,
+          "lng": 102.6203164,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/UXO_Display_-_COPE_Office_-_VIentiane_-_Laos.JPG/960px-UXO_Display_-_COPE_Office_-_VIentiane_-_Laos.JPG",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/UXO_Display_-_COPE_Office_-_VIentiane_-_Laos.JPG/960px-UXO_Display_-_COPE_Office_-_VIentiane_-_Laos.JPG",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Cope_1_%2810690411743%29.jpg/960px-Cope_1_%2810690411743%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Cope_2_%2810690189975%29.jpg/960px-Cope_2_%2810690189975%29.jpg"
+          ],
+          "hours": "9:00–18:00",
+          "price": "Bezpłatnie (datek)"
+        },
+        {
+          "id": "d11-that-dam",
+          "type": "zwiedzanie",
+          "time": "Wieczor",
+          "name": "That Dam (Czarna Stupa)",
+          "address": "Bartholomie Rd, Vientiane",
+          "description": "Stara, porośnięta mchem stupa w środku miasta, według legendy siedziba siedmiogłowego węża naga, który strzeże Vientiane. 5 minut przy okazji spaceru.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=That%20Dam%20%28Czarna%20Stupa%29%2017.96600%2C102.61110",
+          "lat": 17.966,
+          "lng": 102.6111,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/That_Dam.jpg/960px-That_Dam.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/That_Dam.jpg/960px-That_Dam.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/20171118_That_Dam_Vientiane_3053_DxO.jpg/960px-20171118_That_Dam_Vientiane_3053_DxO.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/20171118_That_Dam_Vientiane_3050_DxO.jpg/960px-20171118_That_Dam_Vientiane_3050_DxO.jpg"
+          ],
+          "hours": "Całodobowo",
+          "price": "Bezpłatnie"
+        }
+      ],
+      "returnTransport": null,
+      "food": [
+        {
+          "id": "f11-cafe-eh-eh",
+          "meal": "Śniadanie",
+          "name": "Café Eh Eh",
+          "address": "Weg zum Hotel Parkplatz, ວັງວຽງ",
+          "description": "Mała kawiarnia z dobrą kawą i śniadaniami przed wyjazdem.",
+          "hours": "śr–pn, od rana (wt zamknięte)",
+          "hoursApprox": true,
+          "price": "$",
+          "lat": 18.92258,
+          "lng": 102.44602,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Eh%20Eh%2C%20Vang%20Vieng"
+        },
+        {
+          "id": "f11-joma-vte",
+          "meal": "Kawa",
+          "name": "Joma Bakery Café",
+          "address": "ຖະໜົນ ເຊດຖາທິຣາດ, ບ. ມີໄຊ",
+          "description": "Sprawdzona piekarnio-kawiarnia w centrum: kawa, wypieki, śniadania. Pewny wybór przed lotem.",
+          "hours": "ok. 7:00–21:00",
+          "hoursApprox": true,
+          "price": "$",
+          "lat": 17.96549,
+          "lng": 102.6056,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Joma%20Bakery%20Caf%C3%A9%2C%20Vientiane"
+        },
+        {
+          "id": "f11-doi-ka-noi",
+          "meal": "Kolacja",
+          "name": "Doi Ka Noi",
+          "address": "Saphangmo, ນາໄຊ",
+          "description": "Nowoczesna kuchnia laotańska z sezonowych, lokalnych produktów. Menu zmienia się codziennie. Warto zarezerwować.",
+          "hours": "lunch i kolacja (sprawdźcie dzień)",
+          "hoursApprox": true,
+          "price": "$$",
+          "lat": 17.97,
+          "lng": 102.63206,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Doi%20Ka%20Noi%2C%20Vientiane"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "train",
+          "from": "Vang Vieng",
+          "to": "Vientiane",
+          "info": "Pociąg ok. 1 h",
+          "note": "albo autostrada 1,5–2 h"
+        }
+      ],
+      "date": "2026-12-30",
+      "short": "Vientiane",
+      "stay": {
+        "name": "Vientiane",
+        "lat": 17.964,
+        "lng": 102.608,
+        "note": "Hotel do uzupełnienia. Najwygodniej centrum (Chanthabouly), blisko Mekongu.",
+        "confirmed": false
+      }
+    },
+    {
+      "label": "Dzień 12 — 31 grudnia (czwartek) · Vientiane → Kuala Lumpur · Sylwester",
+      "daySummary": "Lot VTE→KUL 9:20–13:10 (w dokumencie lot 9398 i 1 h 13 min; przy różnicy czasu +1 h podane godziny dają ok. 2 h 50 min, więc sprawdźcie rezerwację). Z KLIA do Moxy Kuala Lumpur Chinatown (No 1 Jalan Hang Lekiu) Grabem ok. 1 h albo KLIA Ekspres do KL Sentral. Po zameldowaniu spacer po Petaling Street, a wieczorem Sylwester z fajerwerkami nad Petronas Towers.",
+      "blocks": [
+        {
+          "id": "d12-petaling",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Petaling Street (Chinatown)",
+          "address": "Jalan Petaling, 50000 Kuala Lumpur",
+          "description": "Główna ulica Chinatown z targiem pod zadaszeniem, ulicznym jedzeniem i kawiarniami w starych kamienicach, tuż obok hotelu Moxy. Wieczorem jest najbardziej gwarnie.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Petaling%20Street%20%28Chinatown%29%203.14444%2C101.69750",
+          "lat": 3.144444,
+          "lng": 101.6975,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kuala_Lumpur._Jalan_Petaling._2019-12-07_15-24-49.jpg/960px-Kuala_Lumpur._Jalan_Petaling._2019-12-07_15-24-49.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kuala_Lumpur._Jalan_Petaling._2019-12-07_15-24-49.jpg/960px-Kuala_Lumpur._Jalan_Petaling._2019-12-07_15-24-49.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2016_Kuala_Lumpur%2C_Ulica_Hang_Lekir_%2801%29.jpg/960px-2016_Kuala_Lumpur%2C_Ulica_Hang_Lekir_%2801%29.jpg"
+          ],
+          "hours": "ok. 10:00–23:00"
+        },
+        {
+          "id": "d12-petronas",
+          "type": "zwiedzanie",
+          "time": "Wieczor",
+          "name": "Petronas Towers i KLCC Park",
+          "address": "Kuala Lumpur City Centre, 50088 Kuala Lumpur",
+          "description": "Symbol Kuala Lumpur. W Sylwestra park KLCC to główne miejsce pokazu fajerwerków nad wieżami. Przyjdźcie co najmniej 2–3 h wcześniej, bo teren szybko się zapełnia; po północy metro jest przepełnione, więc lepiej wrócić pieszo lub Grabem z dalszego punktu.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Petronas%20Towers%20i%20KLCC%20Park%203.15780%2C101.71170",
+          "lat": 3.1578,
+          "lng": 101.7117,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2016_Kuala_Lumpur%2C_Park_KLCC_i_Suria_KLCC_%28cropped%29.jpg/960px-2016_Kuala_Lumpur%2C_Park_KLCC_i_Suria_KLCC_%28cropped%29.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2016_Kuala_Lumpur%2C_Park_KLCC_i_Suria_KLCC_%28cropped%29.jpg/960px-2016_Kuala_Lumpur%2C_Park_KLCC_i_Suria_KLCC_%28cropped%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Architecture_2_%2851855782247%29.jpg/960px-Architecture_2_%2851855782247%29.jpg"
+          ],
+          "hours": "Park całodobowo; skybridge zwykle 9:00–21:00 (bilety online)",
+          "price": "Skybridge ok. 98 MYR"
+        }
+      ],
+      "localTips": "Hotel: Moxy Kuala Lumpur Chinatown, 3 noce (31.12–3.01), 2695 PLN. Po północy w Sylwestra metro i Grab są oblężone; z KLCC do Chinatown dojdziecie pieszo w ok. 40–50 min.",
+      "returnTransport": null,
+      "food": [
+        {
+          "id": "f12-joma-vte",
+          "meal": "Śniadanie",
+          "name": "Joma Bakery Café",
+          "address": "ຖະໜົນ ເຊດຖາທິຣາດ, ບ. ມີໄຊ",
+          "description": "Sprawdzona piekarnio-kawiarnia w centrum: kawa, wypieki, śniadania. Pewny wybór przed lotem.",
+          "hours": "ok. 7:00–21:00",
+          "hoursApprox": true,
+          "price": "$",
+          "lat": 17.96549,
+          "lng": 102.6056,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Joma%20Bakery%20Caf%C3%A9%2C%20Vientiane"
+        },
+        {
+          "id": "f12-madam-kwan",
+          "meal": "Kolacja",
+          "name": "Madam Kwan's KLCC",
+          "address": "Lorong Kuda, Kuala Lumpur City Centre",
+          "description": "Malezyjskie klasyki (nasi lemak, nasi bojari, laksa) przy Petronas Towers. Wygodne przed sylwestrowymi fajerwerkami, ale spodziewajcie się kolejek.",
+          "hours": "ok. 10:00–22:00",
+          "hoursApprox": true,
+          "price": "$$",
+          "lat": 3.15676,
+          "lng": 101.71197,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Madam%20Kwan%27s%20KLCC%2C%20Kuala%20Lumpur"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "plane",
+          "from": "VTE",
+          "to": "KUL",
+          "dep": "09:20",
+          "arr": "13:10",
+          "code": "9398",
+          "note": "W dokumencie 1 h 13 min, a godziny dają ok. 2 h 50 min. Sprawdźcie rezerwację."
+        },
+        {
+          "mode": "car",
+          "from": "KLIA",
+          "to": "Moxy Chinatown",
+          "info": "Grab ok. 1 h albo KLIA Ekspres do KL Sentral (28 min)"
+        }
+      ],
+      "date": "2026-12-31",
+      "short": "KL",
+      "stay": {
+        "name": "Moxy Kuala Lumpur Chinatown",
+        "address": "No 1 Jalan Hang Lekiu, 50100 Kuala Lumpur",
+        "lat": 3.14736,
+        "lng": 101.69756,
+        "note": "3 noce (31.12–3.01) · 2695 PLN",
+        "confirmed": true
+      }
+    },
+    {
+      "label": "Dzień 13 — 1 stycznia (piątek) · Kuala Lumpur",
+      "daySummary": "Nowy Rok. Rano Batu Caves (pociąg KTM z KL Sentral ok. 30 min, warto przed upałem), po powrocie kolonialne centrum: Plac Merdeka i Central Market, wszystko pieszo od hotelu. Wieczorem Kwai Chai Hong i kolacja w Chinatown.",
+      "blocks": [
+        {
+          "id": "d13-batu",
+          "type": "zwiedzanie",
+          "time": "Rano",
+          "name": "Batu Caves",
+          "address": "Gombak, 68100 Batu Caves, Selangor",
+          "description": "Hinduistyczne sanktuarium w wapiennych jaskiniach z 272 kolorowymi schodami i 43-metrowym posągiem Murugana. Dojazd pociągiem KTM z KL Sentral (ok. 30 min) lub Grabem. Najlepiej jechać rano, przed upałem i tłumami.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Batu%20Caves%203.23740%2C101.68390",
+          "lat": 3.2374,
+          "lng": 101.6839,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/960px-Batu_Caves_stairs_2022-05.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/960px-Batu_Caves_stairs_2022-05.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/20190821_Batu_Caves_temple-1.jpg/960px-20190821_Batu_Caves_temple-1.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Batu_Cave_looking_forwards.jpg/960px-Batu_Cave_looking_forwards.jpg"
+          ],
+          "hours": "ok. 6:00–21:00",
+          "price": "Główna jaskinia bezpłatna"
+        },
+        {
+          "id": "d13-merdeka",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Plac Merdeka i Sultan Abdul Samad",
+          "address": "Jalan Raja, 50050 Kuala Lumpur",
+          "description": "Plac, na którym w 1957 r. ogłoszono niepodległość Malezji, z budynkiem Sultan Abdul Samad w stylu mauretańskim. Najładniej wygląda wieczorem po podświetleniu. Obok stoją galeria miejska KL City Gallery i meczet Jamek.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Plac%20Merdeka%20i%20Sultan%20Abdul%20Samad%203.14861%2C101.69444",
+          "lat": 3.14861111,
+          "lng": 101.69444444,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kuala_Lumpur_Sultan_Abdul_Building.jpg/960px-Kuala_Lumpur_Sultan_Abdul_Building.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kuala_Lumpur_Sultan_Abdul_Building.jpg/960px-Kuala_Lumpur_Sultan_Abdul_Building.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/February_2026_-_Sultan_Abdul_Samad_Building_01.jpg/960px-February_2026_-_Sultan_Abdul_Samad_Building_01.jpg"
+          ],
+          "hours": "Plac całodobowo"
+        },
+        {
+          "id": "d13-central-market",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Central Market (Pasar Seni)",
+          "address": "Jalan Hang Kasturi, 50050 Kuala Lumpur",
+          "description": "Art déco hala z rękodziełem, batikiem i pamiątkami, kilka minut pieszo od hotelu Moxy. Dobre miejsce na zakupy w klimatyzacji w czasie popołudniowego upału.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Central%20Market%20%28Pasar%20Seni%29%203.14580%2C101.69560",
+          "lat": 3.1458,
+          "lng": 101.6956,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pasar_Seni_%28Central_Market%29_exterior%2C_Kuala_Lumpur_20231114_102911.jpg/960px-Pasar_Seni_%28Central_Market%29_exterior%2C_Kuala_Lumpur_20231114_102911.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pasar_Seni_%28Central_Market%29_exterior%2C_Kuala_Lumpur_20231114_102911.jpg/960px-Pasar_Seni_%28Central_Market%29_exterior%2C_Kuala_Lumpur_20231114_102911.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Central_Market_Annexe%2C_Kuala_Lumpur.jpg/960px-Central_Market_Annexe%2C_Kuala_Lumpur.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Central_Market_Kuala_Lumpur_before_1916.jpg/960px-Central_Market_Kuala_Lumpur_before_1916.jpg"
+          ],
+          "hours": "10:00–21:30"
+        },
+        {
+          "id": "d13-kwai-chai-hong",
+          "type": "zwiedzanie",
+          "time": "Wieczor",
+          "name": "Kwai Chai Hong",
+          "address": "Lorong Panggong, 50000 Kuala Lumpur",
+          "description": "Odnowiony zaułek w Chinatown z muralami przedstawiającymi życie dawnych chińskich mieszkańców KL. Krótki, fotogeniczny spacer 5 minut od hotelu.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kwai%20Chai%20Hong%203.14161%2C101.69773",
+          "lat": 3.1416091,
+          "lng": 101.6977314,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kwai_Chai_Hong%2C_Kuala_Lumpur_in_May_2020_04.jpg/960px-Kwai_Chai_Hong%2C_Kuala_Lumpur_in_May_2020_04.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kwai_Chai_Hong%2C_Kuala_Lumpur_in_May_2020_04.jpg/960px-Kwai_Chai_Hong%2C_Kuala_Lumpur_in_May_2020_04.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Kwai_Chai_Hong%2C_Kuala_Lumpur_in_May_2020_02.jpg/960px-Kwai_Chai_Hong%2C_Kuala_Lumpur_in_May_2020_02.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kwai_Chai_Hong%2C_Kuala_Lumpur_in_May_2020_03.jpg/960px-Kwai_Chai_Hong%2C_Kuala_Lumpur_in_May_2020_03.jpg"
+          ],
+          "hours": "ok. 8:00–23:00",
+          "price": "Bezpłatnie"
+        }
+      ],
+      "localTips": "Do Batu Caves: zakryte kolana (przy wejściu można wypożyczyć sarong). Uważajcie na makaki, które zabierają jedzenie i torby.",
+      "returnTransport": {
+        "summary": "Pociąg KTM Batu Caves → KL Sentral co ok. 30 min albo Grab (30–45 min)."
+      },
+      "food": [
+        {
+          "id": "f13-ho-kow",
+          "meal": "Śniadanie",
+          "name": "Ho Kow Hainam Kopitiam",
+          "address": "1;1A, Jalan Balai Polis",
+          "description": "Kultowa kawiarnia w stylu kopitiam w Chinatown: tost z kaya, jajka na miękko, kawa po hainańsku. Rano bywa kolejka.",
+          "hours": "wt–nd 7:00–17:00",
+          "hoursApprox": false,
+          "price": "$",
+          "lat": 3.14135,
+          "lng": 101.69768,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ho%20Kow%20Hainam%20Kopitiam%2C%20Kuala%20Lumpur"
+        },
+        {
+          "id": "f13-precious-old-china",
+          "meal": "Lunch",
+          "name": "Precious Old China",
+          "address": "2nd flor, Jalan Hang Kasturi",
+          "description": "Kuchnia nyonya (peranakańska) na piętrze Central Market, w klimatycznym wnętrzu z antykami.",
+          "hours": "ok. 11:00–21:00",
+          "hoursApprox": true,
+          "price": "$$",
+          "lat": 3.14544,
+          "lng": 101.69546,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Precious%20Old%20China%2C%20Kuala%20Lumpur"
+        },
+        {
+          "id": "f13-kim-lian-kee",
+          "meal": "Kolacja",
+          "name": "Kim Lian Kee",
+          "address": "49, Jalan Petaling",
+          "description": "Legendarny makaron Hokkien mee na Petaling Street (od 1927 r.): ciemny, smażony w woku na węglu.",
+          "hours": "wieczorem do późna (orientacyjnie od 17:00)",
+          "hoursApprox": true,
+          "price": "$",
+          "lat": 3.14434,
+          "lng": 101.6975,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kim%20Lian%20Kee%2C%20Kuala%20Lumpur"
+        }
+      ],
+      "legs": [],
+      "date": "2027-01-01",
+      "short": "KL",
+      "stay": {
+        "name": "Moxy Kuala Lumpur Chinatown",
+        "address": "No 1 Jalan Hang Lekiu, 50100 Kuala Lumpur",
+        "lat": 3.14736,
+        "lng": 101.69756,
+        "note": "3 noce (31.12–3.01) · 2695 PLN",
+        "confirmed": true
+      }
+    },
+    {
+      "label": "Dzień 14 — 2 stycznia (sobota) · Kuala Lumpur",
+      "daySummary": "Rano Perdana Botanical Garden, potem Muzeum Sztuki Islamu i Meczet Narodowy (sprawdźcie godziny dla turystów). Po południu świątynia Thean Hou z noworocznymi lampionami (Grab), na zachód słońca KL Tower, a kolacja na Jalan Alor w Bukit Bintang (mapa Odkryj).",
+      "blocks": [
+        {
+          "id": "d14-botanical",
+          "type": "zwiedzanie",
+          "time": "Rano",
+          "name": "Perdana Botanical Garden",
+          "address": "Jalan Kebun Bunga, 55100 Kuala Lumpur",
+          "description": "Duży park z jeziorem i ogrodem orchidei, dobry na spokojny poranek. Sąsiaduje z Muzeum Sztuki Islamu i Meczetem Narodowym.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Perdana%20Botanical%20Garden%203.14300%2C101.68500",
+          "lat": 3.143,
+          "lng": 101.685,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lake_Gardens%2C_Kuala_Lumpur_03.jpg/960px-Lake_Gardens%2C_Kuala_Lumpur_03.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lake_Gardens%2C_Kuala_Lumpur_03.jpg/960px-Lake_Gardens%2C_Kuala_Lumpur_03.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Lake_Gardens%2C_Kuala_Lumpur_01.jpg/960px-Lake_Gardens%2C_Kuala_Lumpur_01.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lake_Gardens%2C_Kuala_Lumpur_02.jpg/960px-Lake_Gardens%2C_Kuala_Lumpur_02.jpg"
+          ],
+          "hours": "7:00–20:00",
+          "price": "Bezpłatnie"
+        },
+        {
+          "id": "d14-islamic-arts",
+          "type": "zwiedzanie",
+          "time": "Przedpoludnie",
+          "name": "Muzeum Sztuki Islamu",
+          "address": "Jalan Lembah Perdana, 50480 Kuala Lumpur",
+          "description": "Jedno z najlepszych muzeów w regionie: kopuły, rękopisy, makiety meczetów świata. Klimatyzowana, spokojna przerwa od upału. Obok stoi Meczet Narodowy.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Muzeum%20Sztuki%20Islamu%203.14190%2C101.68980",
+          "lat": 3.1419,
+          "lng": 101.6898,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Islamic_Arts_Museum_Malaysia_Exterior_%28May_2022%29_-_img_02.jpg/960px-Islamic_Arts_Museum_Malaysia_Exterior_%28May_2022%29_-_img_02.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Islamic_Arts_Museum_Malaysia_Exterior_%28May_2022%29_-_img_02.jpg/960px-Islamic_Arts_Museum_Malaysia_Exterior_%28May_2022%29_-_img_02.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Art_using_calligraphy_at_the_Islamic_Arts_Museum_Malaysia_%2818974180772%29.jpg/960px-Art_using_calligraphy_at_the_Islamic_Arts_Museum_Malaysia_%2818974180772%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Central_illumination_of_the_Royal_Terengganu_Quran_%28Islamic_Arts_Museum_Malaysia%29.jpg/960px-Central_illumination_of_the_Royal_Terengganu_Quran_%28Islamic_Arts_Museum_Malaysia%29.jpg"
+          ],
+          "hours": "9:30–18:00",
+          "price": "ok. 20 MYR"
+        },
+        {
+          "id": "d14-national-mosque",
+          "type": "zwiedzanie",
+          "time": "Przedpoludnie",
+          "name": "Meczet Narodowy (Masjid Negara)",
+          "address": "Jalan Perdana, 50480 Kuala Lumpur",
+          "description": "Modernistyczny meczet z 1965 r. z dachem w kształcie parasola. Turyści wchodzą poza godzinami modlitw; przy wejściu wypożycza się okrycia.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Meczet%20Narodowy%20%28Masjid%20Negara%29%203.14194%2C101.69167",
+          "lat": 3.14194444,
+          "lng": 101.69166667,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/National_Mosque_of_Malaysia%2C_Kuala_Lumpur_2026.jpg/960px-National_Mosque_of_Malaysia%2C_Kuala_Lumpur_2026.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/National_Mosque_of_Malaysia%2C_Kuala_Lumpur_2026.jpg/960px-National_Mosque_of_Malaysia%2C_Kuala_Lumpur_2026.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Dewan_Solat_Utama_Masjid_Negara_iii.jpg/960px-Dewan_Solat_Utama_Masjid_Negara_iii.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Inside_masjid_negara.JPG/960px-Inside_masjid_negara.JPG"
+          ],
+          "hours": "Dla turystów zwykle 9:00–12:00, 15:00–16:00, 17:30–18:30 (pt rano zamknięty)",
+          "price": "Bezpłatnie"
+        },
+        {
+          "id": "d14-thean-hou",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Świątynia Thean Hou",
+          "address": "65 Persiaran Endah, 50460 Kuala Lumpur",
+          "description": "Sześciopiętrowa chińska świątynia na wzgórzu z widokiem na miasto. Na przełomie roku zdobią ją setki czerwonych lampionów. Dojazd tylko Grabem (ok. 15 min z Chinatown).",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%C5%9Awi%C4%85tynia%20Thean%20Hou%203.12167%2C101.68778",
+          "lat": 3.12166667,
+          "lng": 101.68777778,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Thean_Hou_Temple%2C_Kuala_Lumpur-1.jpg/960px-Thean_Hou_Temple%2C_Kuala_Lumpur-1.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Thean_Hou_Temple%2C_Kuala_Lumpur-1.jpg/960px-Thean_Hou_Temple%2C_Kuala_Lumpur-1.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Kuala-Lumpur-Thean-Hou-Temple-Architecture-04.JPG/960px-Kuala-Lumpur-Thean-Hou-Temple-Architecture-04.JPG",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Thean_Hou_KL_2007_pano_garden.jpg/960px-Thean_Hou_KL_2007_pano_garden.jpg"
+          ],
+          "hours": "9:00–18:00",
+          "price": "Bezpłatnie"
+        },
+        {
+          "id": "d14-kl-tower",
+          "type": "zwiedzanie",
+          "time": "Wieczor",
+          "name": "KL Tower (Menara KL)",
+          "address": "2 Jalan Punchak, 50250 Kuala Lumpur",
+          "description": "Wieża telekomunikacyjna z tarasem widokowym i szklaną Sky Box, z której widać Petronas Towers z bliska. U jej stóp rośnie las deszczowy KL Forest Eco Park z kładką w koronach drzew.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=KL%20Tower%20%28Menara%20KL%29%203.15280%2C101.70390",
+          "lat": 3.1528,
+          "lng": 101.7039,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kuala_Lumpur_Tower_20250822_%281%29.jpg/960px-Kuala_Lumpur_Tower_20250822_%281%29.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kuala_Lumpur_Tower_20250822_%281%29.jpg/960px-Kuala_Lumpur_Tower_20250822_%281%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Downtown_Kuala_Lumpur_seen_from_Quill_Residences.jpg/960px-Downtown_Kuala_Lumpur_seen_from_Quill_Residences.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/KL_Tower_View_from_below.jpg/960px-KL_Tower_View_from_below.jpg"
+          ],
+          "hours": "9:00–22:00",
+          "price": "Taras od ok. 60 MYR"
+        }
+      ],
+      "returnTransport": null,
+      "food": [
+        {
+          "id": "f14-nasi-lemak-tanglin",
+          "meal": "Śniadanie",
+          "name": "Nasi Lemak Tanglin",
+          "address": "Jalan Cenderasari, Bukit Bintang",
+          "description": "Jedno z najsłynniejszych nasi lemak w KL, w małym food courcie tuż przy Perdana Botanical Garden. Idealne śniadanie przed ogrodem.",
+          "hours": "rano, do ok. 14:00 lub wyczerpania",
+          "hoursApprox": true,
+          "price": "$",
+          "lat": 3.14408,
+          "lng": 101.69068,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nasi%20Lemak%20Tanglin%2C%20Kuala%20Lumpur"
+        },
+        {
+          "id": "f14-bijan",
+          "meal": "Kolacja",
+          "name": "Bijan Bar & Restaurant",
+          "address": "Jalan Mahmud, Kampung Atas A",
+          "description": "Wykwintna kuchnia malajska (rendang, masak lemak) w Bukit Bintang. Dobra na pożegnalną kolację, z rezerwacją.",
+          "hours": "codz. 16:30–23:00",
+          "hoursApprox": false,
+          "price": "$$$",
+          "lat": 3.14839,
+          "lng": 101.70597,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bijan%20Bar%20%26%20Restaurant%2C%20Kuala%20Lumpur"
+        },
+        {
+          "id": "f14-jalan-alor-food",
+          "meal": "Street food",
+          "name": "Jalan Alor (street food)",
+          "address": "Kuala Lumpur",
+          "description": "Ulica jedzenia: satay, owoce morza, skrzydełka z grilla. Wybierajcie stragany, przy których jedzą miejscowi.",
+          "hours": "ok. 17:00–2:00",
+          "hoursApprox": true,
+          "price": "$",
+          "lat": 3.1456,
+          "lng": 101.7087,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jalan%20Alor%20%28street%20food%29%2C%20Kuala%20Lumpur"
+        }
+      ],
+      "legs": [],
+      "date": "2027-01-02",
+      "short": "KL",
+      "stay": {
+        "name": "Moxy Kuala Lumpur Chinatown",
+        "address": "No 1 Jalan Hang Lekiu, 50100 Kuala Lumpur",
+        "lat": 3.14736,
+        "lng": 101.69756,
+        "note": "3 noce (31.12–3.01) · 2695 PLN",
+        "confirmed": true
+      }
+    },
+    {
+      "label": "Dzień 15 — 3 stycznia (niedziela) · Kuala Lumpur → lot do Frankfurtu",
+      "daySummary": "Ostatni dzień, spokojnie w okolicy hotelu: Sri Mahamariamman i Chan She Shu Yuen, potem ostatnie zakupy w Bukit Bintang. Check-out jest zwykle do 12:00, więc bagaże zostawcie w recepcji. Taksówka na KLIA ok. 21:00 (ok. 1 h), lot LH705 KUL→FRA 23:55 → 6:00 (B787, 13 h 5 min).",
+      "blocks": [
+        {
+          "id": "d15-sri-maha",
+          "type": "zwiedzanie",
+          "time": "Przedpoludnie",
+          "name": "Świątynia Sri Mahamariamman",
+          "address": "163 Jalan Tun H S Lee, 50000 Kuala Lumpur",
+          "description": "Najstarsza hinduistyczna świątynia w KL (1873) z bogato zdobioną wieżą gopuram, 3 minuty od Petaling Street. Buty zostawia się przy wejściu.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%C5%9Awi%C4%85tynia%20Sri%20Mahamariamman%203.14333%2C101.69639",
+          "lat": 3.14333333,
+          "lng": 101.69638889,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Gopuram_-_Sri_Maha_Mariamman_Koyil_KL_-_2022-05.jpg/960px-Gopuram_-_Sri_Maha_Mariamman_Koyil_KL_-_2022-05.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Gopuram_-_Sri_Maha_Mariamman_Koyil_KL_-_2022-05.jpg/960px-Gopuram_-_Sri_Maha_Mariamman_Koyil_KL_-_2022-05.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Garbhagriha_-_Sri_Maha_Mariamman_Koyil_KL.jpg/960px-Garbhagriha_-_Sri_Maha_Mariamman_Koyil_KL.jpg"
+          ],
+          "hours": "ok. 6:00–21:00",
+          "price": "Bezpłatnie"
+        },
+        {
+          "id": "d15-chan-she",
+          "type": "zwiedzanie",
+          "time": "Przedpoludnie",
+          "name": "Chan She Shu Yuen",
+          "address": "172 Jalan Petaling, 50000 Kuala Lumpur",
+          "description": "Świątynia rodu Chan z 1906 r., z ceramicznymi rzeźbami na dachu w kantońskim stylu. Na południowym końcu Petaling Street.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chan%20She%20Shu%20Yuen%203.14070%2C101.69760",
+          "lat": 3.1407,
+          "lng": 101.6976,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Chan_See_Shu_Yuen_Temple%2C_Kuala_Lumpur.jpg/960px-Chan_See_Shu_Yuen_Temple%2C_Kuala_Lumpur.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Chan_See_Shu_Yuen_Temple%2C_Kuala_Lumpur.jpg/960px-Chan_See_Shu_Yuen_Temple%2C_Kuala_Lumpur.jpg"
+          ],
+          "hours": "8:00–17:00",
+          "price": "Bezpłatnie"
+        },
+        {
+          "id": "d15-bukit-bintang",
+          "type": "zwiedzanie",
+          "time": "Popoludnie",
+          "name": "Bukit Bintang",
+          "address": "Jalan Bukit Bintang, 55100 Kuala Lumpur",
+          "description": "Główna dzielnica handlowa z centrami Pavilion i Lot 10. Wieczorem warto połączyć ją z kolacją na Jalan Alor.",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bukit%20Bintang%203.14668%2C101.71119",
+          "lat": 3.14668,
+          "lng": 101.71119,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/View_from_Lot_10_-_Forest_in_the_City_to_Bukti_Bintang_junction_1.jpg/960px-View_from_Lot_10_-_Forest_in_the_City_to_Bukti_Bintang_junction_1.jpg",
+          "images": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/View_from_Lot_10_-_Forest_in_the_City_to_Bukti_Bintang_junction_1.jpg/960px-View_from_Lot_10_-_Forest_in_the_City_to_Bukti_Bintang_junction_1.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/BB_Park_%28211030%29.jpg/960px-BB_Park_%28211030%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bukit_Bintang_2021.jpg/960px-Bukit_Bintang_2021.jpg"
+          ],
+          "hours": "Centra handlowe ok. 10:00–22:00"
+        }
+      ],
+      "returnTransport": null,
+      "food": [
+        {
+          "id": "f15-yut-kee",
+          "meal": "Śniadanie",
+          "name": "Yut Kee",
+          "address": "1, Jalan Kamunting",
+          "description": "Hainańska jadłodajnia z 1928 r.: roti babi, pieczeń wieprzowa, tost z kaya. Na ostatnie śniadanie w KL.",
+          "hours": "wt–nd 8:00–16:30",
+          "hoursApprox": false,
+          "price": "$",
+          "lat": 3.15648,
+          "lng": 101.7003,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Yut%20Kee%2C%20Kuala%20Lumpur"
+        },
+        {
+          "id": "f15-merchants-lane",
+          "meal": "Kawa",
+          "name": "Merchant's Lane",
+          "address": "150, Jalan Petaling",
+          "description": "Kawiarnia w odnowionej kamienicy przy Petaling Street (wejście po schodach). Brunch i kawa w ładnym wnętrzu.",
+          "hours": "ok. 9:30–17:00",
+          "hoursApprox": true,
+          "price": "$$",
+          "lat": 3.14104,
+          "lng": 101.6981,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Merchant%27s%20Lane%2C%20Kuala%20Lumpur"
+        },
+        {
+          "id": "f15-lot10-hutong",
+          "meal": "Kolacja",
+          "name": "Lot 10 Hutong",
+          "address": "50, Jalan Sultan Ismail",
+          "description": "Food court z kultowymi straganami ulicznymi KL pod jednym dachem i w klimatyzacji. Szybka kolacja przed taksówką na lotnisko.",
+          "hours": "ok. 10:00–22:00",
+          "hoursApprox": true,
+          "price": "$",
+          "lat": 3.14693,
+          "lng": 101.71185,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lot%2010%20Hutong%2C%20Kuala%20Lumpur"
+        }
+      ],
+      "legs": [
+        {
+          "mode": "car",
+          "from": "Moxy Chinatown",
+          "to": "KLIA",
+          "info": "Taksówka ok. 1 h",
+          "dep": "ok. 21:00"
+        },
+        {
+          "mode": "plane",
+          "from": "KUL",
+          "to": "FRA",
+          "dep": "23:55",
+          "arr": "06:00 +1",
+          "code": "LH705",
+          "info": "Boeing 787 · 13 h 5 min"
+        }
+      ],
+      "date": "2027-01-03",
+      "short": "KL · lot",
+      "stay": {
+        "name": "Noc w samolocie",
+        "note": "Lot LH705 Kuala Lumpur → Frankfurt (23:55)",
+        "confirmed": true
+      }
+    },
+    {
+      "label": "Dzień 16 — 4 stycznia (poniedziałek) · Frankfurt → Poznań",
+      "daySummary": "Przylot do Frankfurtu o 6:00, potem lot LH1386 FRA→POZ (A319, 1 h 15 min). W dokumencie są godziny 6:00–9:10, a 6:00 to też godzina przylotu z KUL, więc sprawdźcie realną godzinę wylotu i czas na przesiadkę.",
+      "blocks": [],
+      "returnTransport": null,
+      "food": [],
+      "foodNote": "Śniadanie po przylocie we Frankfurcie albo w samolocie.",
+      "legs": [
+        {
+          "mode": "plane",
+          "from": "FRA",
+          "to": "POZ",
+          "dep": "?",
+          "arr": "09:10",
+          "code": "LH1386",
+          "info": "Airbus A319 · 1 h 15 min",
+          "note": "W dokumencie wylot 6:00, a to też godzina przylotu z KUL. Sprawdźcie godzinę."
+        }
+      ],
+      "date": "2027-01-04",
+      "short": "Powrót",
+      "stay": null
+    }
+  ],
+  "discovered": [
+    {
+      "id": "disc-jalan-alor",
+      "category": "restauracje",
+      "city": "Kuala Lumpur",
+      "name": "Jalan Alor",
+      "address": "Jalan Alor, Bukit Bintang, 50200 Kuala Lumpur",
+      "description": "Najsłynniejsza ulica z jedzeniem w KL: setki stolików na chodniku, satay, owoce morza, durian. Życie zaczyna się po zmroku; to część dzielnicy Bukit Bintang.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jalan%20Alor%203.14560%2C101.70870",
+      "lat": 3.1456,
+      "lng": 101.7087,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Jalan_Alor_in_Kuala_Lumpur_during_Corona_virus_lockdown.jpg/960px-Jalan_Alor_in_Kuala_Lumpur_during_Corona_virus_lockdown.jpg",
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Jalan_Alor_in_Kuala_Lumpur_during_Corona_virus_lockdown.jpg/960px-Jalan_Alor_in_Kuala_Lumpur_during_Corona_virus_lockdown.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Jalan_Alor_Street_View1.jpg/960px-Jalan_Alor_Street_View1.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Alor_Street_%28230127%29_03.jpg/960px-Alor_Street_%28230127%29_03.jpg"
+      ],
+      "hours": "ok. 17:00–2:00"
+    },
+    {
+      "id": "disc-buddha-park",
+      "category": "kultura",
+      "city": "Vientiane",
+      "name": "Buddha Park (Xieng Khuan)",
+      "address": "Thanon Tha Deua, ok. 25 km od centrum",
+      "description": "Ogród z ponad 200 betonowymi rzeźbami buddyjskimi i hinduistycznymi z lat 50., w tym 40-metrowy leżący Budda i „dynia” z trzema piętrami nieba i piekła. Dojazd tuk-tukiem lub Grabem ok. 40 min.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Buddha%20Park%20%28Xieng%20Khuan%29%2017.91229%2C102.76540",
+      "lat": 17.91229,
+      "lng": 102.765397,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Buddha_Park.jpg",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/58/Buddha_Park.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Buddha_Park_Head.jpg/960px-Buddha_Park_Head.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Buddha_Park2.jpg/960px-Buddha_Park2.jpg"
+      ],
+      "hours": "8:00–17:00",
+      "price": "ok. 40 000 LAK"
+    },
+    {
+      "id": "disc-si-muang",
+      "category": "kultura",
+      "city": "Vientiane",
+      "name": "Wat Si Muang",
+      "address": "Setthathirath Rd, Vientiane",
+      "description": "Najczęściej odwiedzana przez mieszkańców świątynia miasta z filarem założycielskim (lak muang). Ludzie przychodzą tu prosić o szczęście.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wat%20Si%20Muang%2017.95790%2C102.61710",
+      "lat": 17.9579,
+      "lng": 102.6171,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wat_Si_Muang_2020_-_2.jpg/960px-Wat_Si_Muang_2020_-_2.jpg",
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wat_Si_Muang_2020_-_2.jpg/960px-Wat_Si_Muang_2020_-_2.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Wat_Si_Muang_CIMG_Vientiane_%E3%83%AF%E3%83%83%E3%83%88%E3%83%BB%E3%82%B7%E3%83%A0%E3%82%A2%E3%83%B3_%E3%83%93%E3%82%A8%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3_CIMG4981Wat_Si_Muang.jpg/960px-Wat_Si_Muang_CIMG_Vientiane_%E3%83%AF%E3%83%83%E3%83%88%E3%83%BB%E3%82%B7%E3%83%A0%E3%82%A2%E3%83%B3_%E3%83%93%E3%82%A8%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3_CIMG4981Wat_Si_Muang.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Wat_Si_Muang_CIMG_Vientiane_%E3%83%AF%E3%83%83%E3%83%88%E3%83%BB%E3%82%B7%E3%83%A0%E3%82%A2%E3%83%B3_%E3%83%93%E3%82%A8%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3_CIMG4982.jpg/960px-Wat_Si_Muang_CIMG_Vientiane_%E3%83%AF%E3%83%83%E3%83%88%E3%83%BB%E3%82%B7%E3%83%A0%E3%82%A2%E3%83%B3_%E3%83%93%E3%82%A8%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3_CIMG4982.jpg"
+      ],
+      "hours": "ok. 7:00–19:00",
+      "price": "Bezpłatnie"
+    },
+    {
+      "id": "disc-talat-sao",
+      "category": "zakupy",
+      "city": "Vientiane",
+      "name": "Talat Sao (Morning Market)",
+      "address": "Lane Xang Ave, Vientiane",
+      "description": "Największy bazar w mieście: tkaniny, jedwab, srebro, elektronika. Dobre miejsce na tradycyjne spódnice sinh (przydają się do świątyń).",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Talat%20Sao%20%28Morning%20Market%29%2017.96520%2C102.61440",
+      "lat": 17.9652,
+      "lng": 102.6144,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Talatsao_%40_2012.JPG",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/7/7c/Talatsao_%40_2012.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Morning_Market_%28talat_sao%29_Vientiane%2C_Laos.jpg/960px-Morning_Market_%28talat_sao%29_Vientiane%2C_Laos.jpg"
+      ],
+      "hours": "ok. 8:00–16:00"
+    },
+    {
+      "id": "disc-muang-ngoi",
+      "category": "natura",
+      "city": "Nong Khiaw",
+      "name": "Muang Ngoi Neua (łódź po Nam Ou)",
+      "address": "ok. 1 h łodzią w górę Nam Ou",
+      "description": "Wioska dostępna tylko łodzią, bez ruchu samochodowego. Rejs po Nam Ou między krasowymi ścianami to atrakcja sama w sobie. Na miejscu jest krótki spacer do jaskiń i pól ryżowych.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Muang%20Ngoi%20Neua%20%28%C5%82%C3%B3d%C5%BA%20po%20Nam%20Ou%29%2020.70954%2C102.67560",
+      "lat": 20.70954,
+      "lng": 102.6756,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/MuangNgoiNeuaView.JPG/960px-MuangNgoiNeuaView.JPG",
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/MuangNgoiNeuaView.JPG/960px-MuangNgoiNeuaView.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Muang_Ngoi_Neua_village.jpg/960px-Muang_Ngoi_Neua_village.jpg"
+      ],
+      "hours": "Łódź zwykle ok. 11:00 i 14:00",
+      "price": "Łódź ok. 25 000–30 000 LAK/os."
+    },
+    {
+      "id": "disc-hundred-falls",
+      "category": "natura",
+      "city": "Nong Khiaw",
+      "name": "Trekking 100 Wodospadów",
+      "address": "Ban Don Khoun, łódź z Nong Khiaw",
+      "description": "Całodniowa wycieczka z przewodnikiem: łódź w górę rzeki i wspinaczka korytem kaskadowego strumienia. Mokro i ślisko, ale wyjątkowo. Rezerwacja w agencjach w Nong Khiaw.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Trekking%20100%20Wodospad%C3%B3w%2020.62000%2C102.65500",
+      "lat": 20.62,
+      "lng": 102.655,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/100_Waterfalls_trek.jpg/960px-100_Waterfalls_trek.jpg",
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/100_Waterfalls_trek.jpg/960px-100_Waterfalls_trek.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/100_Waterfalls.jpg/960px-100_Waterfalls.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Landscape_near_Don_Khoun_1.jpg/960px-Landscape_near_Don_Khoun_1.jpg"
+      ],
+      "hours": "Całodniowo",
+      "price": "ok. 250 000–350 000 LAK/os."
+    },
+    {
+      "id": "disc-som-nang",
+      "category": "natura",
+      "city": "Nong Khiaw",
+      "name": "Punkt widokowy Som Nang",
+      "address": "Wejście przy drodze na północ od mostu, osobne niż na Pha Daeng",
+      "description": "Krótsza alternatywa dla Pha Daeng: ok. 20–30 min bardzo stromego, śliskiego podejścia (ok. 500 m szlaku) do widoku na most i zakole Nam Ou. Ma osobne wejście, więc nie myl go ze szlakiem na Pha Daeng.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Punkt%20widokowy%20Som%20Nang%2020.57047%2C102.62017",
+      "lat": 20.57047,
+      "lng": 102.62017,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Nong_Khiaw_Nam_Ou.jpg/960px-Nong_Khiaw_Nam_Ou.jpg",
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Nong_Khiaw_Nam_Ou.jpg/960px-Nong_Khiaw_Nam_Ou.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Nam_Ou_Nong_Khiaw.jpg/960px-Nam_Ou_Nong_Khiaw.jpg"
+      ],
+      "hours": "W dzień"
+    },
+    {
+      "id": "disc-nang-non",
+      "category": "natura",
+      "city": "Nong Khiaw",
+      "name": "Punkt widokowy Nang Non (Śpiąca Dama)",
+      "address": "Drugi brzeg Nam Ou, po zachodniej stronie mostu",
+      "description": "Szlak po drugiej stronie rzeki z dwoma punktami widokowymi (niższym i wyższym) na wioskę i wapienne szczyty. Dobra opcja, jeśli Pha Daeng jest zatłoczony albo chcecie zobaczyć tę górę z naprzeciwka.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Punkt%20widokowy%20Nang%20Non%20%28%C5%9Api%C4%85ca%20Dama%29%2020.57552%2C102.60820",
+      "lat": 20.57552,
+      "lng": 102.6082,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nong_Khiaw_pano%282%29.jpg/960px-Nong_Khiaw_pano%282%29.jpg",
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nong_Khiaw_pano%282%29.jpg/960px-Nong_Khiaw_pano%282%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nong_Khiaw_pano%281%29.jpg/960px-Nong_Khiaw_pano%281%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/View_of_Nong_Khiaw_4.jpg/960px-View_of_Nong_Khiaw_4.jpg"
+      ],
+      "hours": "W dzień"
+    },
+    {
+      "id": "disc-pha-khao",
+      "category": "natura",
+      "city": "Nong Khiaw",
+      "name": "Punkt widokowy Pha Khao",
+      "address": "Szlak na południowy zachód od Nong Khiaw (przez Pha Noi)",
+      "description": "Dłuższy szlak (według oznaczeń ok. 3 h w górę) z kilkoma punktami po drodze, m.in. Pha Noi i jaskinią. Dla chętnych na całodniowy trekking; weźcie dużo wody i wyjdźcie wcześnie.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Punkt%20widokowy%20Pha%20Khao%2020.55335%2C102.60620",
+      "lat": 20.55335,
+      "lng": 102.6062,
+      "imageUrl": null,
+      "images": [],
+      "hours": "Wyjście najlepiej rano"
+    },
+    {
+      "id": "disc-kayak-nk",
+      "category": "sport",
+      "city": "Nong Khiaw",
+      "name": "Kajaki na rzece Nam Ou",
+      "address": "Agencje przy moście w Nong Khiaw",
+      "description": "Spływ kajakiem z nurtem Nam Ou między wapiennymi ścianami. Zwykle w ramach półdniowej lub całodniowej wycieczki z agencji w Nong Khiaw, często razem z wodospadem Tad Mok albo wioską Muang Ngoi.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kajaki%20na%20rzece%20Nam%20Ou%2020.57120%2C102.61550",
+      "lat": 20.5712,
+      "lng": 102.6155,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Nam_Ou_in_Nong_Khiaw.jpg/960px-Nam_Ou_in_Nong_Khiaw.jpg",
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Nam_Ou_in_Nong_Khiaw.jpg/960px-Nam_Ou_in_Nong_Khiaw.jpg"
+      ],
+      "hours": "Pół dnia lub cały dzień"
+    },
+    {
+      "id": "disc-kayak-vv",
+      "category": "sport",
+      "city": "Vang Vieng",
+      "name": "Kajaki / tubing na Nam Song",
+      "address": "Wypożyczalnie w centrum Vang Vieng",
+      "description": "Spływ kajakiem lub na dętce z nurtem Nam Song wśród gór. Agencje łączą to często z jaskinią wodną Tham Nam (wpływa się na dętce po linie).",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kajaki%20/%20tubing%20na%20Nam%20Song%2018.94200%2C102.43800",
+      "lat": 18.942,
+      "lng": 102.438,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Red_metal_bridge_over_the_Nam_Song_River_front_view_in_Vang_Vieng_Laos.jpg/960px-Red_metal_bridge_over_the_Nam_Song_River_front_view_in_Vang_Vieng_Laos.jpg",
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Red_metal_bridge_over_the_Nam_Song_River_front_view_in_Vang_Vieng_Laos.jpg/960px-Red_metal_bridge_over_the_Nam_Song_River_front_view_in_Vang_Vieng_Laos.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Nam_Song_River_Vang_Vieng_Laos.jpg/960px-Nam_Song_River_Vang_Vieng_Laos.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Nam_Song_Vang_Vieng.jpg/960px-Nam_Song_Vang_Vieng.jpg"
+      ],
+      "hours": "Pół dnia",
+      "price": "ok. 150 000–250 000 LAK/os."
+    },
+    {
+      "id": "disc-vieng-tara",
+      "category": "restauracje",
+      "city": "Vang Vieng",
+      "name": "ViengTara Resort (kładki wśród pól ryżowych)",
+      "address": "Ok. 10 min pieszo od centrum Vang Vieng",
+      "description": "Resort z willami na palach wśród pól ryżowych, połączonymi drewnianymi kładkami, z widokiem na góry. Osoby spoza hotelu mogą wpaść na napój do kawiarni na piętrze. Najładniej o zachodzie słońca. Godziny dla gości z zewnątrz najlepiej sprawdzić na miejscu.",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=ViengTara%20Resort%20%28k%C5%82adki%20w%C5%9Br%C3%B3d%20p%C3%B3l%20ry%C5%BCowych%29%2018.92175%2C102.44317",
+      "lat": 18.92175,
+      "lng": 102.44317,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Two_farmers_driving_a_tractor_towing_a_raft_loaded_with_green_rice_sheaves_in_a_paddy_field_of_Vang_Vieng_Laos.jpg/960px-Two_farmers_driving_a_tractor_towing_a_raft_loaded_with_green_rice_sheaves_in_a_paddy_field_of_Vang_Vieng_Laos.jpg",
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Two_farmers_driving_a_tractor_towing_a_raft_loaded_with_green_rice_sheaves_in_a_paddy_field_of_Vang_Vieng_Laos.jpg/960px-Two_farmers_driving_a_tractor_towing_a_raft_loaded_with_green_rice_sheaves_in_a_paddy_field_of_Vang_Vieng_Laos.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Wooden_hut_fence_mountains_and_blue_sky_in_the_green_rice_fields_of_Vang_Vieng_in_Laos.jpg/960px-Wooden_hut_fence_mountains_and_blue_sky_in_the_green_rice_fields_of_Vang_Vieng_in_Laos.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Water_reflection_of_mountains%2C_hut%2C_green_rice_sheaves_scattered_in_a_paddy_field_and_clouds_with_blue_sky_in_Vang_Vieng%2C_Laos.jpg/960px-Water_reflection_of_mountains%2C_hut%2C_green_rice_sheaves_scattered_in_a_paddy_field_and_clouds_with_blue_sky_in_Vang_Vieng%2C_Laos.jpg"
+      ],
+      "hours": "Sprawdźcie na miejscu"
+    }
+  ]
+}
